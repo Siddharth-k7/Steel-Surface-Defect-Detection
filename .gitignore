@@ -1,0 +1,48 @@
+# Raw, converted, and split datasets (large / external downloads)
+v2_strip/datasets/
+v2_strip/raw/
+v2_strip/converted/
+datasets/
+neu_det_yolo_multilabel/
+
+# Training runs, superseded experiments, and checkpoints (keep only final weight)
+v2_strip/runs/
+runs/
+experiments/
+pretrained/
+*.pt
+!weights/strip_v2_best.pt
+*.keras
+*.onnx
+
+# Videos (keep only the two compact fixed_v2 continuous showcase MP4s)
+v2_strip/videos/
+*.mp4
+!v2_strip/continuous_showcase/fixed_v2/continuous_strip_v2_showcase.mp4
+!v2_strip/continuous_showcase/fixed_v2/continuous_strip_v2_gt_vs_pred.mp4
+*.ogv
+*.avi
+*.mov
+*.webm
+*.mkv
+
+# Python, caches, notebooks, logs, temp & installers
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.log
+*.npy
+*.npz
+*.tmp
+*.crdownload
+*.exe
+.DS_Store
+Thumbs.db
+
+# Secrets and local credentials
+.env
+.env.*
+kaggle.json
+*.pem
+*.key

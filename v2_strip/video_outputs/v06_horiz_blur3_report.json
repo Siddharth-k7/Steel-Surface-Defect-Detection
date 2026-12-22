@@ -1,0 +1,63 @@
+{
+  "summary": {
+    "video_id": "v06_horiz_blur3",
+    "dir": "H",
+    "window": "400x400",
+    "speed": 16,
+    "alpha_beta": "1.00/+0",
+    "blur_k": 3,
+    "clean_fp_check": false,
+    "frames": 151,
+    "gt_boxes": 415,
+    "pred_boxes_025": 483,
+    "TP_025": 260,
+    "FP_025": 223,
+    "FN_025": 155,
+    "P_025": 0.5383,
+    "R_025": 0.6265,
+    "mAP50": 0.6217,
+    "mAP50_95": 0.4512,
+    "infer_fps": 42.76,
+    "e2e_fps": 35.13,
+    "unique_pred_tracks": 158
+  },
+  "ap_per_class": {
+    "scratch_linear": {
+      "P_opt": 0.5667,
+      "R_opt": 0.4884,
+      "mAP50": 0.569,
+      "mAP50_95": 0.3498
+    },
+    "inclusion": {
+      "P_opt": 0.9062,
+      "R_opt": 0.3333,
+      "mAP50": 0.5528,
+      "mAP50_95": 0.3859
+    },
+    "patch_spot": {
+      "P_opt": 0.5845,
+      "R_opt": 0.6471,
+      "mAP50": 0.608,
+      "mAP50_95": 0.3173
+    },
+    "pit": {
+      "P_opt": 0.2038,
+      "R_opt": 0.1429,
+      "mAP50": 0.1273,
+      "mAP50_95": 0.0751
+    },
+    "dent_deformation": {
+      "P_opt": 0.7124,
+      "R_opt": 0.8947,
+      "mAP50": 0.8732,
+      "mAP50_95": 0.6885
+    },
+    "hole_punch": {
+      "P_opt": 0.8572,
+      "R_opt": 1.0,
+      "mAP50": 1.0,
+      "mAP50_95": 0.8908
+    }
+  },
+  "output_mp4": "v2_strip/video_outputs/v06_horiz_blur3_annotated.mp4"
+}

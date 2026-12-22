@@ -1,0 +1,43 @@
+{
+  "merged_classes": [
+    "scratch_linear",
+    "inclusion",
+    "patch_spot",
+    "pit",
+    "dent_deformation",
+    "hole_punch",
+    "other"
+  ],
+  "raw_to_merged": {
+    "cr7_det": {
+      "inclusion": "inclusion",
+      "dents": "dent_deformation",
+      "oil_spots": "patch_spot",
+      "pits": "pit",
+      "punching": "hole_punch",
+      "linear": "scratch_linear",
+      "macular": "patch_spot"
+    },
+    "gc10_det": {
+      "1_chongkong": "hole_punch",
+      "2_hanfeng": "other",
+      "3_yueyawan": "hole_punch",
+      "4_shuiban": "patch_spot",
+      "5_youban": "patch_spot",
+      "6_siban": "patch_spot",
+      "7_yiwu": "inclusion",
+      "8_yahen": "dent_deformation",
+      "9_zhehen": "dent_deformation",
+      "10_yaozhed": "dent_deformation",
+      "10_yaozhe": "dent_deformation"
+    },
+    "neu_det": {
+      "crazing": "other",
+      "inclusion": "inclusion",
+      "patches": "patch_spot",
+      "pitted_surface": "pit",
+      "rolled-in_scale": "other",
+      "scratches": "scratch_linear"
+    }
+  }
+}

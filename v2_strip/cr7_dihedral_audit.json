@@ -1,0 +1,35 @@
+{
+  "total_cr7_unique_images": 4081,
+  "metric": "32x32 grayscale corr>=0.99 AND MAE<=2.5/255",
+  "pairs_by_transform": {
+    "id": 481,
+    "fliph": 80,
+    "flipv": 33,
+    "rot90": 0,
+    "rot180": 0,
+    "rot270": 0,
+    "transpose": 0,
+    "transverse": 0
+  },
+  "cross_split_pairs_by_transform": {
+    "id": 0,
+    "fliph": 0,
+    "flipv": 0,
+    "rot90": 0,
+    "rot180": 0,
+    "rot270": 0,
+    "transpose": 0,
+    "transverse": 0
+  },
+  "unique_cross_split_pairs": 0,
+  "total_dihedral_clusters": 3731,
+  "multi_image_dihedral_clusters": 79,
+  "largest_dihedral_cluster": 71,
+  "cross_split_dihedral_clusters": 0,
+  "self_symmetry_mae_le_5": {
+    "fliph": 2059,
+    "flipv": 1455,
+    "rot180": 1104
+  },
+  "sample_cross_split_pairs": []
+}

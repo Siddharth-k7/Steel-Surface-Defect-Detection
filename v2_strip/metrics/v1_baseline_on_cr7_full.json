@@ -1,0 +1,178 @@
+{
+  "weights": "experiments/yolo26s_v1/weights/best.pt",
+  "img_dir": "v2_strip/datasets/exp_a_zero_shot_cr7/images/test_cr7_full",
+  "images": 4081,
+  "total_gt_boxes": 10859,
+  "imgsz": 640,
+  "conf_eval": 0.001,
+  "iou_nms": 0.6,
+  "v1_remap": true,
+  "tile_large": false,
+  "elapsed_sec": 162.58,
+  "fps": 25.1,
+  "macro_classes_0_to_5": {
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "precision_opt": 0.0393,
+    "recall_opt": 0.0373,
+    "mAP50": 0.0061,
+    "mAP50_95": 0.0026,
+    "P_at_025": 0.0338,
+    "R_at_025": 0.0192
+  },
+  "macro_all_present_0_to_6": {
+    "classes": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "precision_opt": 0.0393,
+    "recall_opt": 0.0373,
+    "mAP50": 0.0061,
+    "mAP50_95": 0.0026,
+    "P_at_025": 0.0338,
+    "R_at_025": 0.0192
+  },
+  "macro_v1_covered_0_to_3": {
+    "classes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "precision_opt": 0.059,
+    "recall_opt": 0.056,
+    "mAP50": 0.0092,
+    "mAP50_95": 0.004,
+    "P_at_025": 0.0507,
+    "R_at_025": 0.0289
+  },
+  "class_6_other_preds": {
+    "conf>=0.001": 24774,
+    "conf>=0.100": 2401,
+    "conf>=0.250": 1627,
+    "conf>=0.500": 929
+  },
+  "class_6_other_images": {
+    "conf>=0.001": 2300,
+    "conf>=0.100": 854,
+    "conf>=0.250": 669,
+    "conf>=0.500": 473
+  },
+  "per_class": {
+    "scratch_linear": {
+      "class_id": 0,
+      "gt_boxes": 1517,
+      "preds_at_025": 237,
+      "in_model_vocab": true,
+      "precision_opt": 0.0636,
+      "recall_opt": 0.029,
+      "mAP50": 0.0033,
+      "mAP50_95": 0.0011,
+      "P_at_025": 0.0338,
+      "R_at_025": 0.0053,
+      "TP_025": 8,
+      "FP_025": 229,
+      "FN_025": 1509
+    },
+    "inclusion": {
+      "class_id": 1,
+      "gt_boxes": 1840,
+      "preds_at_025": 3941,
+      "in_model_vocab": true,
+      "precision_opt": 0.029,
+      "recall_opt": 0.1272,
+      "mAP50": 0.0157,
+      "mAP50_95": 0.0046,
+      "P_at_025": 0.0355,
+      "R_at_025": 0.0761,
+      "TP_025": 140,
+      "FP_025": 3801,
+      "FN_025": 1700
+    },
+    "patch_spot": {
+      "class_id": 2,
+      "gt_boxes": 3175,
+      "preds_at_025": 826,
+      "in_model_vocab": true,
+      "precision_opt": 0.1381,
+      "recall_opt": 0.0661,
+      "mAP50": 0.0176,
+      "mAP50_95": 0.0101,
+      "P_at_025": 0.1283,
+      "R_at_025": 0.0334,
+      "TP_025": 106,
+      "FP_025": 720,
+      "FN_025": 3069
+    },
+    "pit": {
+      "class_id": 3,
+      "gt_boxes": 1816,
+      "preds_at_025": 193,
+      "in_model_vocab": true,
+      "precision_opt": 0.0053,
+      "recall_opt": 0.0017,
+      "mAP50": 0.0001,
+      "mAP50_95": 0.0,
+      "P_at_025": 0.0052,
+      "R_at_025": 0.0006,
+      "TP_025": 1,
+      "FP_025": 192,
+      "FN_025": 1815
+    },
+    "dent_deformation": {
+      "class_id": 4,
+      "gt_boxes": 1226,
+      "preds_at_025": 0,
+      "in_model_vocab": false,
+      "precision_opt": null,
+      "recall_opt": null,
+      "mAP50": null,
+      "mAP50_95": null,
+      "P_at_025": null,
+      "R_at_025": null,
+      "TP_025": 0,
+      "FP_025": 0,
+      "FN_025": 1226
+    },
+    "hole_punch": {
+      "class_id": 5,
+      "gt_boxes": 1285,
+      "preds_at_025": 0,
+      "in_model_vocab": false,
+      "precision_opt": null,
+      "recall_opt": null,
+      "mAP50": null,
+      "mAP50_95": null,
+      "P_at_025": null,
+      "R_at_025": null,
+      "TP_025": 0,
+      "FP_025": 0,
+      "FN_025": 1285
+    },
+    "other": {
+      "class_id": 6,
+      "gt_boxes": 0,
+      "preds_at_025": 1627,
+      "in_model_vocab": true,
+      "precision_opt": null,
+      "recall_opt": null,
+      "mAP50": null,
+      "mAP50_95": null,
+      "P_at_025": null,
+      "R_at_025": null,
+      "TP_025": 0,
+      "FP_025": 1627,
+      "FN_025": 0
+    }
+  }
+}

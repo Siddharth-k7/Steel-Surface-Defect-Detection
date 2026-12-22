@@ -1,0 +1,66 @@
+# Controlled YOLO11n V2 Training Configuration for NEU Steel Surface Defect Detection
+# Preserves V1 baseline weights (steel_defect_best.pt) and all existing runs/experiments.
+
+task: detect
+mode: train
+model: yolo11n.pt
+data: neu_det_yolo_multilabel/data.yaml
+pretrained: true
+
+# Core training schedule & hardware settings
+imgsz: 640
+epochs: 120
+patience: 25
+batch: 8
+nbs: 64
+device: 0
+workers: 0
+cache: false
+amp: true
+
+# Optimizer & learning-rate schedule
+optimizer: AdamW
+lr0: 0.001
+lrf: 0.01
+cos_lr: true
+warmup_epochs: 3.0
+warmup_momentum: 0.8
+warmup_bias_lr: 0.0
+momentum: 0.937
+weight_decay: 0.0005
+
+# Loss weights
+box: 7.5
+cls: 0.5
+dfl: 1.5
+cls_pw: 0.0
+
+# Grayscale-compatible augmentations (v8_transforms)
+hsv_h: 0.0
+hsv_s: 0.0
+hsv_v: 0.3
+degrees: 0.0
+translate: 0.1
+scale: 0.5
+shear: 0.0
+perspective: 0.0
+flipud: 0.5
+fliplr: 0.5
+bgr: 0.0
+mosaic: 1.0
+close_mosaic: 15
+mixup: 0.0
+cutmix: 0.0
+copy_paste: 0.0
+
+# Reproducibility, validation & outputs
+seed: 42
+deterministic: true
+val: true
+plots: true
+verbose: true
+project: experiments
+name: yolo11n_v2
+exist_ok: false
+save: true
+save_period: 15

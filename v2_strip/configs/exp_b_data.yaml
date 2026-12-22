@@ -1,0 +1,13 @@
+path: v2_strip/datasets/exp_b_with_cr7_train
+train: images/train
+val: images/val
+test: images/test_cr7
+nc: 7
+names:
+- scratch_linear
+- inclusion
+- patch_spot
+- pit
+- dent_deformation
+- hole_punch
+- other

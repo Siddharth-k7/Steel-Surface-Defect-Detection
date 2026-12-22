@@ -1,0 +1,568 @@
+{
+  "simulated_only": true,
+  "disclaimer": "Simulated continuous strip built strictly from held-out test_cr7 clean background crops and feathered defect patches. Does NOT represent real factory coil video or prove live-line generalization.",
+  "weights": "v2_strip/runs/exp_b_yolo26s_640/weights/best.pt",
+  "settings": {
+    "seed": 202612,
+    "fp16": true,
+    "conf": 0.25,
+    "nms_iou": 0.6,
+    "match_iou": 0.5,
+    "min_visible_frac": 0.4,
+    "imgsz": 640,
+    "output_res": [
+      1280,
+      720
+    ],
+    "fps": 30,
+    "world_window": [
+      640,
+      480
+    ],
+    "scroll_speed_px_per_frame": 6
+  },
+  "source_provenance": {
+    "split": "test_cr7 ONLY (zero train/val, zero GC10/NEU, zero mirroring)",
+    "bg_unique_source_images_showcase": 23,
+    "bg_unique_source_images_control": 22,
+    "placed_defects_count": 24,
+    "placed_defects_by_class": {
+      "patch_spot": 4,
+      "dent_deformation": 4,
+      "scratch_linear": 4,
+      "inclusion": 4,
+      "pit": 4,
+      "hole_punch": 4
+    },
+    "placed_defects": [
+      {
+        "gt_id": 1,
+        "class_id": 2,
+        "class_name": "patch_spot",
+        "world_xyxy": [
+          622.0,
+          78.4,
+          636.3,
+          99.0
+        ],
+        "source_image": "cr7_oil_spots112.jpg",
+        "source_box_xyxy": [
+          54.9,
+          279.4,
+          69.3,
+          300.0
+        ]
+      },
+      {
+        "gt_id": 2,
+        "class_id": 4,
+        "class_name": "dent_deformation",
+        "world_xyxy": [
+          728.1,
+          289.7,
+          872.7,
+          395.7
+        ],
+        "source_image": "cr7_dents243.jpg",
+        "source_box_xyxy": [
+          128.1,
+          83.7,
+          272.7,
+          189.7
+        ]
+      },
+      {
+        "gt_id": 3,
+        "class_id": 0,
+        "class_name": "scratch_linear",
+        "world_xyxy": [
+          1015.7,
+          240.4,
+          1026.8,
+          392.2
+        ],
+        "source_image": "cr7_linear231.jpg",
+        "source_box_xyxy": [
+          194.7,
+          58.4,
+          205.8,
+          210.2
+        ]
+      },
+      {
+        "gt_id": 4,
+        "class_id": 4,
+        "class_name": "dent_deformation",
+        "world_xyxy": [
+          1152.2,
+          74.0,
+          1258.0,
+          146.2
+        ],
+        "source_image": "cr7_dents104.jpg",
+        "source_box_xyxy": [
+          50.2,
+          230.0,
+          156.0,
+          302.2
+        ]
+      },
+      {
+        "gt_id": 5,
+        "class_id": 1,
+        "class_name": "inclusion",
+        "world_xyxy": [
+          1357.8,
+          226.2,
+          1367.1,
+          232.6
+        ],
+        "source_image": "cr7_inclusions447.jpg",
+        "source_box_xyxy": [
+          341.9,
+          246.2,
+          351.1,
+          252.6
+        ]
+      },
+      {
+        "gt_id": 6,
+        "class_id": 0,
+        "class_name": "scratch_linear",
+        "world_xyxy": [
+          1516.1,
+          54.8,
+          1524.9,
+          118.6
+        ],
+        "source_image": "cr7_linear553.jpg",
+        "source_box_xyxy": [
+          341.1,
+          24.8,
+          349.9,
+          88.6
+        ]
+      },
+      {
+        "gt_id": 7,
+        "class_id": 3,
+        "class_name": "pit",
+        "world_xyxy": [
+          1638.7,
+          150.1,
+          1671.7,
+          169.6
+        ],
+        "source_image": "cr7_pits79.jpg",
+        "source_box_xyxy": [
+          30.7,
+          304.1,
+          63.7,
+          323.6
+        ]
+      },
+      {
+        "gt_id": 8,
+        "class_id": 0,
+        "class_name": "scratch_linear",
+        "world_xyxy": [
+          1819.6,
+          413.8,
+          1828.9,
+          453.6
+        ],
+        "source_image": "cr7_linear200.jpg",
+        "source_box_xyxy": [
+          199.6,
+          339.8,
+          208.9,
+          379.6
+        ]
+      },
+      {
+        "gt_id": 9,
+        "class_id": 4,
+        "class_name": "dent_deformation",
+        "world_xyxy": [
+          1944.1,
+          77.2,
+          2062.7,
+          253.8
+        ],
+        "source_image": "cr7_dents239.jpg",
+        "source_box_xyxy": [
+          117.1,
+          176.2,
+          235.7,
+          352.8
+        ]
+      },
+      {
+        "gt_id": 10,
+        "class_id": 3,
+        "class_name": "pit",
+        "world_xyxy": [
+          2105.8,
+          147.5,
+          2125.2,
+          160.6
+        ],
+        "source_image": "cr7_pits99.jpg",
+        "source_box_xyxy": [
+          98.8,
+          310.5,
+          118.2,
+          323.6
+        ]
+      },
+      {
+        "gt_id": 11,
+        "class_id": 3,
+        "class_name": "pit",
+        "world_xyxy": [
+          2215.6,
+          125.8,
+          2222.5,
+          133.9
+        ],
+        "source_image": "cr7_pits503.jpg",
+        "source_box_xyxy": [
+          141.6,
+          217.8,
+          148.5,
+          225.9
+        ]
+      },
+      {
+        "gt_id": 12,
+        "class_id": 2,
+        "class_name": "patch_spot",
+        "world_xyxy": [
+          2368.1,
+          243.3,
+          2378.2,
+          315.5
+        ],
+        "source_image": "cr7_oil_spots471.jpg",
+        "source_box_xyxy": [
+          326.1,
+          227.3,
+          336.2,
+          299.5
+        ]
+      },
+      {
+        "gt_id": 13,
+        "class_id": 2,
+        "class_name": "patch_spot",
+        "world_xyxy": [
+          2456.8,
+          208.5,
+          2498.2,
+          366.2
+        ],
+        "source_image": "cr7_macular26.jpg",
+        "source_box_xyxy": [
+          320.8,
+          60.5,
+          362.2,
+          218.2
+        ]
+      },
+      {
+        "gt_id": 14,
+        "class_id": 5,
+        "class_name": "hole_punch",
+        "world_xyxy": [
+          2630.8,
+          326.9,
+          2716.4,
+          362.9
+        ],
+        "source_image": "cr7_punching429.jpg",
+        "source_box_xyxy": [
+          80.8,
+          184.9,
+          166.4,
+          220.9
+        ]
+      },
+      {
+        "gt_id": 15,
+        "class_id": 5,
+        "class_name": "hole_punch",
+        "world_xyxy": [
+          2783.7,
+          117.7,
+          2852.3,
+          154.7
+        ],
+        "source_image": "cr7_punching162.jpg",
+        "source_box_xyxy": [
+          166.7,
+          302.7,
+          235.3,
+          339.7
+        ]
+      },
+      {
+        "gt_id": 16,
+        "class_id": 0,
+        "class_name": "scratch_linear",
+        "world_xyxy": [
+          2890.5,
+          196.4,
+          2899.4,
+          228.5
+        ],
+        "source_image": "cr7_linear14.jpg",
+        "source_box_xyxy": [
+          321.5,
+          170.4,
+          330.4,
+          202.5
+        ]
+      },
+      {
+        "gt_id": 17,
+        "class_id": 2,
+        "class_name": "patch_spot",
+        "world_xyxy": [
+          2965.4,
+          75.0,
+          2983.9,
+          125.1
+        ],
+        "source_image": "cr7_oil_spots166.jpg",
+        "source_box_xyxy": [
+          292.4,
+          308.0,
+          310.9,
+          358.1
+        ]
+      },
+      {
+        "gt_id": 18,
+        "class_id": 5,
+        "class_name": "hole_punch",
+        "world_xyxy": [
+          3034.8,
+          81.4,
+          3103.4,
+          118.4
+        ],
+        "source_image": "cr7_punching587.jpg",
+        "source_box_xyxy": [
+          170.8,
+          204.4,
+          239.4,
+          241.4
+        ]
+      },
+      {
+        "gt_id": 19,
+        "class_id": 3,
+        "class_name": "pit",
+        "world_xyxy": [
+          3180.0,
+          321.6,
+          3195.5,
+          341.0
+        ],
+        "source_image": "cr7_pits93.jpg",
+        "source_box_xyxy": [
+          183.0,
+          125.6,
+          198.5,
+          145.0
+        ]
+      },
+      {
+        "gt_id": 20,
+        "class_id": 5,
+        "class_name": "hole_punch",
+        "world_xyxy": [
+          3289.6,
+          159.3,
+          3358.2,
+          196.3
+        ],
+        "source_image": "cr7_punching107.jpg",
+        "source_box_xyxy": [
+          167.6,
+          333.3,
+          236.2,
+          370.3
+        ]
+      },
+      {
+        "gt_id": 21,
+        "class_id": 1,
+        "class_name": "inclusion",
+        "world_xyxy": [
+          3469.6,
+          321.0,
+          3510.0,
+          334.1
+        ],
+        "source_image": "cr7_inclusions38.jpg",
+        "source_box_xyxy": [
+          144.6,
+          367.0,
+          185.0,
+          380.1
+        ]
+      },
+      {
+        "gt_id": 22,
+        "class_id": 4,
+        "class_name": "dent_deformation",
+        "world_xyxy": [
+          3559.0,
+          59.4,
+          3704.5,
+          204.0
+        ],
+        "source_image": "cr7_dents259.jpg",
+        "source_box_xyxy": [
+          128.0,
+          64.4,
+          273.5,
+          209.0
+        ]
+      },
+      {
+        "gt_id": 23,
+        "class_id": 1,
+        "class_name": "inclusion",
+        "world_xyxy": [
+          3812.1,
+          186.0,
+          3828.3,
+          219.6
+        ],
+        "source_image": "cr7_linear366.jpg",
+        "source_box_xyxy": [
+          338.0,
+          121.0,
+          354.3,
+          154.6
+        ]
+      },
+      {
+        "gt_id": 24,
+        "class_id": 1,
+        "class_name": "inclusion",
+        "world_xyxy": [
+          3951.0,
+          247.1,
+          3968.5,
+          255.8
+        ],
+        "source_image": "cr7_inclusions290.jpg",
+        "source_box_xyxy": [
+          164.0,
+          198.1,
+          181.5,
+          206.8
+        ]
+      }
+    ]
+  },
+  "showcase_25s": {
+    "frames": 750,
+    "duration_s": 25.0,
+    "elapsed_s": 108.09,
+    "avg_e2e_fps": 6.94,
+    "avg_infer_ms": 59.25,
+    "total_gt_frame_boxes": 2592,
+    "total_pred_frame_boxes": 1692,
+    "TP": 795,
+    "FP": 897,
+    "FN": 1797,
+    "precision": 0.4699,
+    "recall": 0.3067,
+    "f1": 0.3711,
+    "per_class": {
+      "scratch_linear": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 427,
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0
+      },
+      "inclusion": {
+        "TP": 26,
+        "FP": 344,
+        "FN": 404,
+        "P": 0.0703,
+        "R": 0.0605,
+        "F1": 0.065
+      },
+      "patch_spot": {
+        "TP": 10,
+        "FP": 330,
+        "FN": 416,
+        "P": 0.0294,
+        "R": 0.0235,
+        "F1": 0.0261
+      },
+      "pit": {
+        "TP": 0,
+        "FP": 0,
+        "FN": 430,
+        "P": 0.0,
+        "R": 0.0,
+        "F1": 0.0
+      },
+      "dent_deformation": {
+        "TP": 436,
+        "FP": 186,
+        "FN": 7,
+        "P": 0.701,
+        "R": 0.9842,
+        "F1": 0.8188
+      },
+      "hole_punch": {
+        "TP": 323,
+        "FP": 37,
+        "FN": 113,
+        "P": 0.8972,
+        "R": 0.7408,
+        "F1": 0.8116
+      }
+    },
+    "control_false_alarms": null
+  },
+  "control_10s_no_defects": {
+    "frames": 300,
+    "duration_s": 10.0,
+    "elapsed_s": 36.94,
+    "avg_e2e_fps": 8.12,
+    "avg_infer_ms": 64.69,
+    "total_gt_frame_boxes": 0,
+    "total_pred_frame_boxes": 0,
+    "TP": 0,
+    "FP": 0,
+    "FN": 0,
+    "precision": null,
+    "recall": null,
+    "f1": null,
+    "per_class": {},
+    "control_false_alarms": []
+  },
+  "outputs": {
+    "bg_check": "v2_strip/continuous_showcase/continuous_bg_check.jpg",
+    "showcase_mp4": "v2_strip/continuous_showcase/continuous_strip_showcase.mp4",
+    "gt_vs_pred_mp4": "v2_strip/continuous_showcase/continuous_strip_gt_vs_pred.mp4",
+    "control_mp4": "v2_strip/continuous_showcase/continuous_strip_control_10s.mp4",
+    "screenshots": [
+      "v2_strip/continuous_showcase/screenshots/shot_01_f0147.jpg",
+      "v2_strip/continuous_showcase/screenshots/shot_02_f0299.jpg",
+      "v2_strip/continuous_showcase/screenshots/shot_03_f0458.jpg",
+      "v2_strip/continuous_showcase/screenshots/shot_04_f0606.jpg"
+    ],
+    "contact_sheet_4shots": "v2_strip/continuous_showcase/continuous_strip_4shots.jpg"
+  }
+}

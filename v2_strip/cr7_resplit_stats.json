@@ -1,0 +1,41 @@
+{
+  "cr7_train": {
+    "images": 2869,
+    "boxes": 7592,
+    "merged": {
+      "scratch_linear": 1063,
+      "inclusion": 1284,
+      "patch_spot": 2218,
+      "pit": 1268,
+      "dent_deformation": 860,
+      "hole_punch": 899,
+      "other": 0
+    }
+  },
+  "cr7_val": {
+    "images": 400,
+    "boxes": 1092,
+    "merged": {
+      "scratch_linear": 152,
+      "inclusion": 185,
+      "patch_spot": 319,
+      "pit": 187,
+      "dent_deformation": 121,
+      "hole_punch": 128,
+      "other": 0
+    }
+  },
+  "cr7_test": {
+    "images": 812,
+    "boxes": 2175,
+    "merged": {
+      "scratch_linear": 302,
+      "inclusion": 371,
+      "patch_spot": 638,
+      "pit": 361,
+      "dent_deformation": 245,
+      "hole_punch": 258,
+      "other": 0
+    }
+  }
+}

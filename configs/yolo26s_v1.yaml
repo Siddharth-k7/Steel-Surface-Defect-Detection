@@ -1,0 +1,66 @@
+# Exploration Experiment 2: YOLO26s (NMS-Free End-to-End 1-to-1 + ProgLoss/STAL + L1 Regression)
+# Same controlled grayscale & texture-preserving schedule as yolo11s_v1 for fair comparison.
+
+task: detect
+mode: train
+model: yolo26s.pt
+data: neu_det_yolo_multilabel/data.yaml
+pretrained: true
+
+# Core training schedule & hardware safety (RTX 3050 6GB + 16GB Windows host)
+imgsz: 640
+epochs: 85
+patience: 25
+batch: 8
+nbs: 64
+device: 0
+workers: 0
+cache: false
+amp: true
+
+# Optimizer & learning-rate schedule
+optimizer: AdamW
+lr0: 0.001
+lrf: 0.01
+cos_lr: true
+warmup_epochs: 3.0
+warmup_momentum: 0.8
+warmup_bias_lr: 0.0
+momentum: 0.937
+weight_decay: 0.0005
+
+# Loss weights (DFL automatically falls back to normalized L1 for reg_max=1 in YOLO26)
+box: 7.5
+cls: 0.5
+dfl: 1.5
+cls_pw: 0.0
+
+# Texture-preserving grayscale augmentations
+hsv_h: 0.0
+hsv_s: 0.0
+hsv_v: 0.35
+degrees: 0.0
+translate: 0.1
+scale: 0.25
+shear: 0.0
+perspective: 0.0
+flipud: 0.5
+fliplr: 0.5
+bgr: 0.0
+mosaic: 0.5
+close_mosaic: 20
+mixup: 0.0
+cutmix: 0.0
+copy_paste: 0.0
+
+# Reproducibility & outputs
+seed: 42
+deterministic: true
+val: true
+plots: true
+verbose: true
+project: experiments
+name: yolo26s_v1
+exist_ok: false
+save: true
+save_period: 15

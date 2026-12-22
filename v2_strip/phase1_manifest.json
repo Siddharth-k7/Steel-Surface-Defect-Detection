@@ -1,0 +1,551 @@
+{
+  "severstal_status": {
+    "present": false,
+    "train_csv_exists": false,
+    "train_images_count": 0,
+    "expected_path": "v2_strip/raw/severstal"
+  },
+  "merged_classes": [
+    "scratch_linear",
+    "inclusion",
+    "patch_spot",
+    "pit",
+    "dent_deformation",
+    "hole_punch",
+    "other"
+  ],
+  "raw_to_merged": {
+    "cr7_det": {
+      "inclusion": "inclusion",
+      "dents": "dent_deformation",
+      "oil_spots": "patch_spot",
+      "pits": "pit",
+      "punching": "hole_punch",
+      "linear": "scratch_linear",
+      "macular": "patch_spot"
+    },
+    "gc10_det": {
+      "1_chongkong": "hole_punch",
+      "2_hanfeng": "other",
+      "3_yueyawan": "hole_punch",
+      "4_shuiban": "patch_spot",
+      "5_youban": "patch_spot",
+      "6_siban": "patch_spot",
+      "7_yiwu": "inclusion",
+      "8_yahen": "dent_deformation",
+      "9_zhehen": "dent_deformation",
+      "10_yaozhed": "dent_deformation",
+      "10_yaozhe": "dent_deformation"
+    },
+    "neu_det": {
+      "crazing": "other",
+      "inclusion": "inclusion",
+      "patches": "patch_spot",
+      "pitted_surface": "pit",
+      "rolled-in_scale": "other",
+      "scratches": "scratch_linear"
+    }
+  },
+  "duplicate_audit": {
+    "total_input_images": 8234,
+    "exact_sha256_dup_groups": 60,
+    "exact_sha256_by_dataset": {
+      "cr7_det": 59,
+      "neu_det": 1
+    },
+    "exact_sha256_extra_images_dropped": 60,
+    "exact_cross_dataset_groups": 0,
+    "exact_cross_orig_split_groups": 1,
+    "kept_unique_images": 8174,
+    "near_dup_metric": "32x32 grayscale corr>=0.99 AND MAE<=2.5/255",
+    "near_dup_pairs_same_dataset": 1910,
+    "near_dup_pairs_cross_dataset": 0,
+    "near_dup_pairs_cross_orig_split": 34,
+    "near_dup_multi_image_clusters": 173,
+    "largest_near_cluster_size": 40,
+    "sample_exact_groups": [
+      [
+        "cr7_dents199",
+        "cr7_dents202"
+      ],
+      [
+        "cr7_dents203",
+        "cr7_dents204"
+      ],
+      [
+        "cr7_dents218",
+        "cr7_dents76"
+      ],
+      [
+        "cr7_dents229",
+        "cr7_dents30"
+      ],
+      [
+        "cr7_dents353",
+        "cr7_dents364"
+      ]
+    ],
+    "sample_near_clusters": [
+      [
+        "cr7_dents104",
+        "cr7_linear159",
+        "cr7_linear195",
+        "cr7_pits371"
+      ],
+      [
+        "cr7_dents108",
+        "cr7_dents109",
+        "cr7_dents118",
+        "cr7_dents119"
+      ],
+      [
+        "cr7_dents115",
+        "cr7_dents405"
+      ],
+      [
+        "cr7_dents120",
+        "cr7_dents121",
+        "cr7_dents129",
+        "cr7_dents140"
+      ],
+      [
+        "cr7_dents138",
+        "cr7_dents461"
+      ]
+    ]
+  },
+  "per_dataset_unique_stats": {
+    "cr7_det": {
+      "split": "cr7_det",
+      "images": 4081,
+      "empty_images": 0,
+      "total_boxes": 10859,
+      "by_dataset": {
+        "cr7_det": 4081
+      },
+      "merged_class_boxes": {
+        "scratch_linear": 1517,
+        "inclusion": 1840,
+        "patch_spot": 3175,
+        "pit": 1816,
+        "dent_deformation": 1226,
+        "hole_punch": 1285,
+        "other": 0
+      },
+      "raw_class_boxes": {
+        "cr7_det:dents": 1226,
+        "cr7_det:inclusion": 1840,
+        "cr7_det:linear": 1517,
+        "cr7_det:macular": 1422,
+        "cr7_det:oil_spots": 1753,
+        "cr7_det:pits": 1816,
+        "cr7_det:punching": 1285
+      }
+    },
+    "gc10_det": {
+      "split": "gc10_det",
+      "images": 2294,
+      "empty_images": 2,
+      "total_boxes": 3564,
+      "by_dataset": {
+        "gc10_det": 2294
+      },
+      "merged_class_boxes": {
+        "scratch_linear": 0,
+        "inclusion": 347,
+        "patch_spot": 1807,
+        "pit": 0,
+        "dent_deformation": 303,
+        "hole_punch": 594,
+        "other": 513
+      },
+      "raw_class_boxes": {
+        "gc10_det:10_yaozhed": 144,
+        "gc10_det:1_chongkong": 329,
+        "gc10_det:2_hanfeng": 513,
+        "gc10_det:3_yueyawan": 265,
+        "gc10_det:4_shuiban": 354,
+        "gc10_det:5_youban": 569,
+        "gc10_det:6_siban": 884,
+        "gc10_det:7_yiwu": 347,
+        "gc10_det:8_yahen": 85,
+        "gc10_det:9_zhehen": 74
+      }
+    },
+    "neu_det": {
+      "split": "neu_det",
+      "images": 1799,
+      "empty_images": 0,
+      "total_boxes": 4186,
+      "by_dataset": {
+        "neu_det": 1799
+      },
+      "merged_class_boxes": {
+        "scratch_linear": 548,
+        "inclusion": 1011,
+        "patch_spot": 878,
+        "pit": 432,
+        "dent_deformation": 0,
+        "hole_punch": 0,
+        "other": 1317
+      },
+      "raw_class_boxes": {
+        "neu_det:crazing": 689,
+        "neu_det:inclusion": 1011,
+        "neu_det:patches": 878,
+        "neu_det:pitted_surface": 432,
+        "neu_det:rolled-in_scale": 628,
+        "neu_det:scratches": 548
+      }
+    }
+  },
+  "exp_a_zero_shot_cr7": {
+    "train": {
+      "split": "train",
+      "images": 3473,
+      "empty_images": 2,
+      "total_boxes": 6585,
+      "by_dataset": {
+        "gc10_det": 1946,
+        "neu_det": 1527
+      },
+      "merged_class_boxes": {
+        "scratch_linear": 465,
+        "inclusion": 1154,
+        "patch_spot": 2283,
+        "pit": 367,
+        "dent_deformation": 257,
+        "hole_punch": 505,
+        "other": 1554
+      },
+      "raw_class_boxes": {
+        "gc10_det:10_yaozhed": 124,
+        "gc10_det:1_chongkong": 279,
+        "gc10_det:2_hanfeng": 437,
+        "gc10_det:3_yueyawan": 226,
+        "gc10_det:4_shuiban": 314,
+        "gc10_det:5_youban": 491,
+        "gc10_det:6_siban": 736,
+        "gc10_det:7_yiwu": 289,
+        "gc10_det:8_yahen": 68,
+        "gc10_det:9_zhehen": 65,
+        "neu_det:crazing": 568,
+        "neu_det:inclusion": 865,
+        "neu_det:patches": 742,
+        "neu_det:pitted_surface": 367,
+        "neu_det:rolled-in_scale": 549,
+        "neu_det:scratches": 465
+      }
+    },
+    "val": {
+      "split": "val",
+      "images": 620,
+      "empty_images": 0,
+      "total_boxes": 1165,
+      "by_dataset": {
+        "gc10_det": 348,
+        "neu_det": 272
+      },
+      "merged_class_boxes": {
+        "scratch_linear": 83,
+        "inclusion": 204,
+        "patch_spot": 402,
+        "pit": 65,
+        "dent_deformation": 46,
+        "hole_punch": 89,
+        "other": 276
+      },
+      "raw_class_boxes": {
+        "gc10_det:10_yaozhed": 20,
+        "gc10_det:1_chongkong": 50,
+        "gc10_det:2_hanfeng": 76,
+        "gc10_det:3_yueyawan": 39,
+        "gc10_det:4_shuiban": 40,
+        "gc10_det:5_youban": 78,
+        "gc10_det:6_siban": 148,
+        "gc10_det:7_yiwu": 58,
+        "gc10_det:8_yahen": 17,
+        "gc10_det:9_zhehen": 9,
+        "neu_det:crazing": 121,
+        "neu_det:inclusion": 146,
+        "neu_det:patches": 136,
+        "neu_det:pitted_surface": 65,
+        "neu_det:rolled-in_scale": 79,
+        "neu_det:scratches": 83
+      }
+    },
+    "test_cr7_full": {
+      "split": "test_cr7_full",
+      "images": 4081,
+      "empty_images": 0,
+      "total_boxes": 10859,
+      "by_dataset": {
+        "cr7_det": 4081
+      },
+      "merged_class_boxes": {
+        "scratch_linear": 1517,
+        "inclusion": 1840,
+        "patch_spot": 3175,
+        "pit": 1816,
+        "dent_deformation": 1226,
+        "hole_punch": 1285,
+        "other": 0
+      },
+      "raw_class_boxes": {
+        "cr7_det:dents": 1226,
+        "cr7_det:inclusion": 1840,
+        "cr7_det:linear": 1517,
+        "cr7_det:macular": 1422,
+        "cr7_det:oil_spots": 1753,
+        "cr7_det:pits": 1816,
+        "cr7_det:punching": 1285
+      }
+    },
+    "test_cr7_subset": {
+      "split": "test_cr7_subset",
+      "images": 816,
+      "empty_images": 0,
+      "total_boxes": 2177,
+      "by_dataset": {
+        "cr7_det": 816
+      },
+      "merged_class_boxes": {
+        "scratch_linear": 305,
+        "inclusion": 369,
+        "patch_spot": 638,
+        "pit": 362,
+        "dent_deformation": 246,
+        "hole_punch": 257,
+        "other": 0
+      },
+      "raw_class_boxes": {
+        "cr7_det:dents": 246,
+        "cr7_det:inclusion": 369,
+        "cr7_det:linear": 305,
+        "cr7_det:macular": 285,
+        "cr7_det:oil_spots": 353,
+        "cr7_det:pits": 362,
+        "cr7_det:punching": 257
+      }
+    }
+  },
+  "exp_b_with_cr7_train": {
+    "train": {
+      "split": "train",
+      "images": 6336,
+      "empty_images": 2,
+      "total_boxes": 14176,
+      "by_dataset": {
+        "cr7_det": 2863,
+        "gc10_det": 1946,
+        "neu_det": 1527
+      },
+      "merged_class_boxes": {
+        "scratch_linear": 1523,
+        "inclusion": 2440,
+        "patch_spot": 4501,
+        "pit": 1639,
+        "dent_deformation": 1114,
+        "hole_punch": 1405,
+        "other": 1554
+      },
+      "raw_class_boxes": {
+        "cr7_det:dents": 857,
+        "cr7_det:inclusion": 1286,
+        "cr7_det:linear": 1058,
+        "cr7_det:macular": 995,
+        "cr7_det:oil_spots": 1223,
+        "cr7_det:pits": 1272,
+        "cr7_det:punching": 900,
+        "gc10_det:10_yaozhed": 124,
+        "gc10_det:1_chongkong": 279,
+        "gc10_det:2_hanfeng": 437,
+        "gc10_det:3_yueyawan": 226,
+        "gc10_det:4_shuiban": 314,
+        "gc10_det:5_youban": 491,
+        "gc10_det:6_siban": 736,
+        "gc10_det:7_yiwu": 289,
+        "gc10_det:8_yahen": 68,
+        "gc10_det:9_zhehen": 65,
+        "neu_det:crazing": 568,
+        "neu_det:inclusion": 865,
+        "neu_det:patches": 742,
+        "neu_det:pitted_surface": 367,
+        "neu_det:rolled-in_scale": 549,
+        "neu_det:scratches": 465
+      }
+    },
+    "val": {
+      "split": "val",
+      "images": 1022,
+      "empty_images": 0,
+      "total_boxes": 2256,
+      "by_dataset": {
+        "cr7_det": 402,
+        "gc10_det": 348,
+        "neu_det": 272
+      },
+      "merged_class_boxes": {
+        "scratch_linear": 237,
+        "inclusion": 389,
+        "patch_spot": 721,
+        "pit": 247,
+        "dent_deformation": 169,
+        "hole_punch": 217,
+        "other": 276
+      },
+      "raw_class_boxes": {
+        "cr7_det:dents": 123,
+        "cr7_det:inclusion": 185,
+        "cr7_det:linear": 154,
+        "cr7_det:macular": 142,
+        "cr7_det:oil_spots": 177,
+        "cr7_det:pits": 182,
+        "cr7_det:punching": 128,
+        "gc10_det:10_yaozhed": 20,
+        "gc10_det:1_chongkong": 50,
+        "gc10_det:2_hanfeng": 76,
+        "gc10_det:3_yueyawan": 39,
+        "gc10_det:4_shuiban": 40,
+        "gc10_det:5_youban": 78,
+        "gc10_det:6_siban": 148,
+        "gc10_det:7_yiwu": 58,
+        "gc10_det:8_yahen": 17,
+        "gc10_det:9_zhehen": 9,
+        "neu_det:crazing": 121,
+        "neu_det:inclusion": 146,
+        "neu_det:patches": 136,
+        "neu_det:pitted_surface": 65,
+        "neu_det:rolled-in_scale": 79,
+        "neu_det:scratches": 83
+      }
+    },
+    "val_cr7_only": {
+      "split": "val_cr7_only",
+      "images": 402,
+      "empty_images": 0,
+      "total_boxes": 1091,
+      "by_dataset": {
+        "cr7_det": 402
+      },
+      "merged_class_boxes": {
+        "scratch_linear": 154,
+        "inclusion": 185,
+        "patch_spot": 319,
+        "pit": 182,
+        "dent_deformation": 123,
+        "hole_punch": 128,
+        "other": 0
+      },
+      "raw_class_boxes": {
+        "cr7_det:dents": 123,
+        "cr7_det:inclusion": 185,
+        "cr7_det:linear": 154,
+        "cr7_det:macular": 142,
+        "cr7_det:oil_spots": 177,
+        "cr7_det:pits": 182,
+        "cr7_det:punching": 128
+      }
+    },
+    "test_cr7": {
+      "split": "test_cr7",
+      "images": 816,
+      "empty_images": 0,
+      "total_boxes": 2177,
+      "by_dataset": {
+        "cr7_det": 816
+      },
+      "merged_class_boxes": {
+        "scratch_linear": 305,
+        "inclusion": 369,
+        "patch_spot": 638,
+        "pit": 362,
+        "dent_deformation": 246,
+        "hole_punch": 257,
+        "other": 0
+      },
+      "raw_class_boxes": {
+        "cr7_det:dents": 246,
+        "cr7_det:inclusion": 369,
+        "cr7_det:linear": 305,
+        "cr7_det:macular": 285,
+        "cr7_det:oil_spots": 353,
+        "cr7_det:pits": 362,
+        "cr7_det:punching": 257
+      }
+    }
+  },
+  "cr7_test_zero_defect_images": 0,
+  "cr7_test_lowest_defect_samples": [
+    {
+      "uid": "cr7_inclusions151",
+      "num_boxes": 1,
+      "raw_classes": [
+        "inclusion"
+      ]
+    },
+    {
+      "uid": "cr7_inclusions16",
+      "num_boxes": 1,
+      "raw_classes": [
+        "inclusion"
+      ]
+    },
+    {
+      "uid": "cr7_inclusions171",
+      "num_boxes": 1,
+      "raw_classes": [
+        "inclusion"
+      ]
+    },
+    {
+      "uid": "cr7_inclusions244",
+      "num_boxes": 1,
+      "raw_classes": [
+        "inclusion"
+      ]
+    },
+    {
+      "uid": "cr7_inclusions270",
+      "num_boxes": 1,
+      "raw_classes": [
+        "inclusion"
+      ]
+    },
+    {
+      "uid": "cr7_inclusions277",
+      "num_boxes": 1,
+      "raw_classes": [
+        "inclusion"
+      ]
+    },
+    {
+      "uid": "cr7_inclusions324",
+      "num_boxes": 1,
+      "raw_classes": [
+        "inclusion"
+      ]
+    },
+    {
+      "uid": "cr7_inclusions331",
+      "num_boxes": 1,
+      "raw_classes": [
+        "inclusion"
+      ]
+    },
+    {
+      "uid": "cr7_inclusions384",
+      "num_boxes": 1,
+      "raw_classes": [
+        "inclusion"
+      ]
+    },
+    {
+      "uid": "cr7_inclusions94",
+      "num_boxes": 1,
+      "raw_classes": [
+        "inclusion"
+      ]
+    }
+  ]
+}

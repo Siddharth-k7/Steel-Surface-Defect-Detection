@@ -1,0 +1,6048 @@
+{
+  "evaluation_mode": "qualitative_only_no_ground_truth_labels",
+  "accuracy_metrics": null,
+  "model_weights": "v2_strip/runs/exp_b_yolo26s_640/weights/best.pt",
+  "fp16": true,
+  "settings": {
+    "conf": 0.25,
+    "iou": 0.6,
+    "imgsz": 640,
+    "device": "0"
+  },
+  "video_info": {
+    "source": "v2_strip/real_clips/acroni_slab_roller_line.mp4",
+    "output_mp4": "v2_strip/real_outputs/acroni_slab_roller_line/acroni_slab_roller_line_strip_v2_annotated.mp4",
+    "contact_sheet": "v2_strip/real_outputs/acroni_slab_roller_line/acroni_slab_roller_line_contact_sheet.jpg",
+    "screenshots": [
+      "v2_strip/real_outputs/acroni_slab_roller_line/screenshots/shot_01_f00024.jpg",
+      "v2_strip/real_outputs/acroni_slab_roller_line/screenshots/shot_02_f00075.jpg",
+      "v2_strip/real_outputs/acroni_slab_roller_line/screenshots/shot_03_f00126.jpg",
+      "v2_strip/real_outputs/acroni_slab_roller_line/screenshots/shot_04_f00174.jpg",
+      "v2_strip/real_outputs/acroni_slab_roller_line/screenshots/shot_05_f00225.jpg",
+      "v2_strip/real_outputs/acroni_slab_roller_line/screenshots/shot_06_f00276.jpg"
+    ],
+    "input_resolution": [
+      1280,
+      720
+    ],
+    "source_fps": 29.97,
+    "frames_processed": 300,
+    "frames_with_detections": 270,
+    "pct_frames_with_detections": 90.0
+  },
+  "performance": {
+    "processing_seconds": 40.38,
+    "average_e2e_fps": 7.43
+  },
+  "detection_counts_unverified": {
+    "total_predicted_boxes": 278,
+    "mean_boxes_per_frame": 0.93,
+    "per_class": {
+      "scratch_linear": {
+        "count": 0,
+        "mean_conf": null,
+        "max_conf": null
+      },
+      "inclusion": {
+        "count": 0,
+        "mean_conf": null,
+        "max_conf": null
+      },
+      "patch_spot": {
+        "count": 0,
+        "mean_conf": null,
+        "max_conf": null
+      },
+      "pit": {
+        "count": 278,
+        "mean_conf": 0.2972,
+        "max_conf": 0.3904
+      },
+      "dent_deformation": {
+        "count": 0,
+        "mean_conf": null,
+        "max_conf": null
+      },
+      "hole_punch": {
+        "count": 0,
+        "mean_conf": null,
+        "max_conf": null
+      },
+      "other": {
+        "count": 0,
+        "mean_conf": null,
+        "max_conf": null
+      }
+    }
+  },
+  "frames": [
+    {
+      "frame_index": 1,
+      "timestamp_s": 0.0,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 2,
+      "timestamp_s": 0.033,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.259,
+          "xyxy": [
+            35.0,
+            290.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 3,
+      "timestamp_s": 0.067,
+      "num_detections": 2,
+      "per_class_counts": {
+        "pit": 2
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.259,
+          "xyxy": [
+            38.0,
+            289.0,
+            1280.0,
+            720.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2576,
+          "xyxy": [
+            462.2,
+            324.0,
+            1278.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 4,
+      "timestamp_s": 0.1,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2583,
+          "xyxy": [
+            459.8,
+            323.8,
+            1278.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 5,
+      "timestamp_s": 0.133,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2698,
+          "xyxy": [
+            461.0,
+            323.8,
+            1278.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 6,
+      "timestamp_s": 0.167,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2651,
+          "xyxy": [
+            458.2,
+            324.5,
+            1278.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 7,
+      "timestamp_s": 0.2,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2712,
+          "xyxy": [
+            457.8,
+            325.0,
+            1278.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 8,
+      "timestamp_s": 0.234,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2744,
+          "xyxy": [
+            455.8,
+            324.0,
+            1278.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 9,
+      "timestamp_s": 0.267,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2837,
+          "xyxy": [
+            456.2,
+            323.0,
+            1278.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 10,
+      "timestamp_s": 0.3,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2751,
+          "xyxy": [
+            450.0,
+            323.0,
+            1278.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 11,
+      "timestamp_s": 0.334,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2854,
+          "xyxy": [
+            443.0,
+            323.0,
+            1278.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 12,
+      "timestamp_s": 0.367,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2854,
+          "xyxy": [
+            443.8,
+            323.8,
+            1278.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 13,
+      "timestamp_s": 0.4,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.283,
+          "xyxy": [
+            438.2,
+            322.0,
+            1278.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 14,
+      "timestamp_s": 0.434,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2737,
+          "xyxy": [
+            42.0,
+            289.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 15,
+      "timestamp_s": 0.467,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2698,
+          "xyxy": [
+            438.8,
+            320.8,
+            1279.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 16,
+      "timestamp_s": 0.501,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2637,
+          "xyxy": [
+            434.8,
+            319.5,
+            1279.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 17,
+      "timestamp_s": 0.534,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2925,
+          "xyxy": [
+            46.0,
+            288.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 18,
+      "timestamp_s": 0.567,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2737,
+          "xyxy": [
+            48.0,
+            288.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 19,
+      "timestamp_s": 0.601,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2983,
+          "xyxy": [
+            44.0,
+            288.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 20,
+      "timestamp_s": 0.634,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2917,
+          "xyxy": [
+            46.0,
+            288.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 21,
+      "timestamp_s": 0.667,
+      "num_detections": 2,
+      "per_class_counts": {
+        "pit": 2
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.291,
+          "xyxy": [
+            434.0,
+            321.5,
+            1278.0,
+            720.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2554,
+          "xyxy": [
+            21.0,
+            280.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 22,
+      "timestamp_s": 0.701,
+      "num_detections": 2,
+      "per_class_counts": {
+        "pit": 2
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2798,
+          "xyxy": [
+            434.0,
+            321.5,
+            1278.0,
+            720.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2598,
+          "xyxy": [
+            20.0,
+            279.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 23,
+      "timestamp_s": 0.734,
+      "num_detections": 2,
+      "per_class_counts": {
+        "pit": 2
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2847,
+          "xyxy": [
+            437.8,
+            323.5,
+            1278.0,
+            720.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2598,
+          "xyxy": [
+            21.0,
+            278.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 24,
+      "timestamp_s": 0.767,
+      "num_detections": 2,
+      "per_class_counts": {
+        "pit": 2
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2766,
+          "xyxy": [
+            436.2,
+            323.5,
+            1278.0,
+            720.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2546,
+          "xyxy": [
+            21.0,
+            280.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 25,
+      "timestamp_s": 0.801,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2959,
+          "xyxy": [
+            45.0,
+            290.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 26,
+      "timestamp_s": 0.834,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3218,
+          "xyxy": [
+            44.0,
+            290.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 27,
+      "timestamp_s": 0.868,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3328,
+          "xyxy": [
+            42.0,
+            292.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 28,
+      "timestamp_s": 0.901,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3123,
+          "xyxy": [
+            46.0,
+            291.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 29,
+      "timestamp_s": 0.934,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2959,
+          "xyxy": [
+            54.0,
+            289.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 30,
+      "timestamp_s": 0.968,
+      "num_detections": 2,
+      "per_class_counts": {
+        "pit": 2
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2869,
+          "xyxy": [
+            433.8,
+            323.5,
+            1278.0,
+            720.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2605,
+          "xyxy": [
+            25.0,
+            282.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 31,
+      "timestamp_s": 1.001,
+      "num_detections": 2,
+      "per_class_counts": {
+        "pit": 2
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.304,
+          "xyxy": [
+            433.8,
+            324.0,
+            1278.0,
+            720.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2651,
+          "xyxy": [
+            22.0,
+            279.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 32,
+      "timestamp_s": 1.034,
+      "num_detections": 2,
+      "per_class_counts": {
+        "pit": 2
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2791,
+          "xyxy": [
+            441.8,
+            323.2,
+            1278.0,
+            720.0
+          ]
+        },
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.269,
+          "xyxy": [
+            22.0,
+            276.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 33,
+      "timestamp_s": 1.068,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2822,
+          "xyxy": [
+            48.0,
+            289.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 34,
+      "timestamp_s": 1.101,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2917,
+          "xyxy": [
+            447.0,
+            327.0,
+            1278.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 35,
+      "timestamp_s": 1.134,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2766,
+          "xyxy": [
+            448.0,
+            327.5,
+            1279.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 36,
+      "timestamp_s": 1.168,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2847,
+          "xyxy": [
+            446.0,
+            327.5,
+            1278.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 37,
+      "timestamp_s": 1.201,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2903,
+          "xyxy": [
+            42.0,
+            290.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 38,
+      "timestamp_s": 1.235,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3174,
+          "xyxy": [
+            39.0,
+            295.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 39,
+      "timestamp_s": 1.268,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3008,
+          "xyxy": [
+            38.0,
+            295.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 40,
+      "timestamp_s": 1.301,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3157,
+          "xyxy": [
+            40.0,
+            292.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 41,
+      "timestamp_s": 1.335,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3364,
+          "xyxy": [
+            38.0,
+            292.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 42,
+      "timestamp_s": 1.368,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3049,
+          "xyxy": [
+            38.0,
+            293.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 43,
+      "timestamp_s": 1.401,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3032,
+          "xyxy": [
+            17.0,
+            284.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 44,
+      "timestamp_s": 1.435,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2925,
+          "xyxy": [
+            40.0,
+            294.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 45,
+      "timestamp_s": 1.468,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2917,
+          "xyxy": [
+            40.0,
+            294.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 46,
+      "timestamp_s": 1.502,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2666,
+          "xyxy": [
+            41.0,
+            296.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 47,
+      "timestamp_s": 1.535,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 48,
+      "timestamp_s": 1.568,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 49,
+      "timestamp_s": 1.602,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2539,
+          "xyxy": [
+            446.0,
+            337.0,
+            1278.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 50,
+      "timestamp_s": 1.635,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 51,
+      "timestamp_s": 1.668,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 52,
+      "timestamp_s": 1.702,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 53,
+      "timestamp_s": 1.735,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 54,
+      "timestamp_s": 1.768,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 55,
+      "timestamp_s": 1.802,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2798,
+          "xyxy": [
+            44.0,
+            295.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 56,
+      "timestamp_s": 1.835,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 57,
+      "timestamp_s": 1.869,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 58,
+      "timestamp_s": 1.902,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2539,
+          "xyxy": [
+            49.0,
+            295.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 59,
+      "timestamp_s": 1.935,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2524,
+          "xyxy": [
+            45.0,
+            295.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 60,
+      "timestamp_s": 1.969,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2822,
+          "xyxy": [
+            46.0,
+            295.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 61,
+      "timestamp_s": 2.002,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2974,
+          "xyxy": [
+            42.0,
+            298.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 62,
+      "timestamp_s": 2.035,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3184,
+          "xyxy": [
+            36.0,
+            299.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 63,
+      "timestamp_s": 2.069,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3276,
+          "xyxy": [
+            37.0,
+            296.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 64,
+      "timestamp_s": 2.102,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3218,
+          "xyxy": [
+            38.0,
+            296.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 65,
+      "timestamp_s": 2.135,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3081,
+          "xyxy": [
+            39.0,
+            298.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 66,
+      "timestamp_s": 2.169,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3091,
+          "xyxy": [
+            40.0,
+            300.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 67,
+      "timestamp_s": 2.202,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3115,
+          "xyxy": [
+            42.0,
+            300.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 68,
+      "timestamp_s": 2.236,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3345,
+          "xyxy": [
+            37.0,
+            299.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 69,
+      "timestamp_s": 2.269,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3115,
+          "xyxy": [
+            42.0,
+            298.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 70,
+      "timestamp_s": 2.302,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2847,
+          "xyxy": [
+            46.0,
+            297.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 71,
+      "timestamp_s": 2.336,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3132,
+          "xyxy": [
+            44.0,
+            298.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 72,
+      "timestamp_s": 2.369,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2983,
+          "xyxy": [
+            49.0,
+            297.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 73,
+      "timestamp_s": 2.402,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3252,
+          "xyxy": [
+            44.0,
+            299.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 74,
+      "timestamp_s": 2.436,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3486,
+          "xyxy": [
+            44.0,
+            299.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 75,
+      "timestamp_s": 2.469,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3694,
+          "xyxy": [
+            43.0,
+            297.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 76,
+      "timestamp_s": 2.503,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3174,
+          "xyxy": [
+            45.0,
+            300.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 77,
+      "timestamp_s": 2.536,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3513,
+          "xyxy": [
+            43.0,
+            299.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 78,
+      "timestamp_s": 2.569,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3337,
+          "xyxy": [
+            42.0,
+            299.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 79,
+      "timestamp_s": 2.603,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3621,
+          "xyxy": [
+            36.0,
+            301.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 80,
+      "timestamp_s": 2.636,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3867,
+          "xyxy": [
+            35.0,
+            300.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 81,
+      "timestamp_s": 2.669,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3711,
+          "xyxy": [
+            38.0,
+            300.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 82,
+      "timestamp_s": 2.703,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3557,
+          "xyxy": [
+            40.0,
+            302.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 83,
+      "timestamp_s": 2.736,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3638,
+          "xyxy": [
+            37.0,
+            301.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 84,
+      "timestamp_s": 2.769,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3381,
+          "xyxy": [
+            35.0,
+            303.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 85,
+      "timestamp_s": 2.803,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3477,
+          "xyxy": [
+            40.0,
+            302.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 86,
+      "timestamp_s": 2.836,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3364,
+          "xyxy": [
+            39.0,
+            303.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 87,
+      "timestamp_s": 2.87,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3149,
+          "xyxy": [
+            17.0,
+            295.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 88,
+      "timestamp_s": 2.903,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3372,
+          "xyxy": [
+            17.0,
+            296.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 89,
+      "timestamp_s": 2.936,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3293,
+          "xyxy": [
+            16.0,
+            297.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 90,
+      "timestamp_s": 2.97,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2903,
+          "xyxy": [
+            50.0,
+            304.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 91,
+      "timestamp_s": 3.003,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3066,
+          "xyxy": [
+            45.0,
+            304.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 92,
+      "timestamp_s": 3.036,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2991,
+          "xyxy": [
+            44.0,
+            304.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 93,
+      "timestamp_s": 3.07,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2942,
+          "xyxy": [
+            43.0,
+            305.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 94,
+      "timestamp_s": 3.103,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2751,
+          "xyxy": [
+            49.0,
+            305.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 95,
+      "timestamp_s": 3.136,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2705,
+          "xyxy": [
+            187.0,
+            319.2,
+            1265.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 96,
+      "timestamp_s": 3.17,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 97,
+      "timestamp_s": 3.203,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2751,
+          "xyxy": [
+            14.0,
+            297.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 98,
+      "timestamp_s": 3.237,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3049,
+          "xyxy": [
+            13.0,
+            298.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 99,
+      "timestamp_s": 3.27,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2886,
+          "xyxy": [
+            14.0,
+            298.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 100,
+      "timestamp_s": 3.303,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2935,
+          "xyxy": [
+            12.0,
+            298.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 101,
+      "timestamp_s": 3.337,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2974,
+          "xyxy": [
+            10.0,
+            299.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 102,
+      "timestamp_s": 3.37,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 103,
+      "timestamp_s": 3.403,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2854,
+          "xyxy": [
+            8.0,
+            300.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 104,
+      "timestamp_s": 3.437,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 105,
+      "timestamp_s": 3.47,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 106,
+      "timestamp_s": 3.504,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 107,
+      "timestamp_s": 3.537,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 108,
+      "timestamp_s": 3.57,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 109,
+      "timestamp_s": 3.604,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 110,
+      "timestamp_s": 3.637,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 111,
+      "timestamp_s": 3.67,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 112,
+      "timestamp_s": 3.704,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2727,
+          "xyxy": [
+            16.0,
+            299.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 113,
+      "timestamp_s": 3.737,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2727,
+          "xyxy": [
+            18.0,
+            297.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 114,
+      "timestamp_s": 3.77,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 115,
+      "timestamp_s": 3.804,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 116,
+      "timestamp_s": 3.837,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 117,
+      "timestamp_s": 3.871,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2637,
+          "xyxy": [
+            17.0,
+            296.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 118,
+      "timestamp_s": 3.904,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2666,
+          "xyxy": [
+            18.0,
+            298.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 119,
+      "timestamp_s": 3.937,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.291,
+          "xyxy": [
+            18.0,
+            298.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 120,
+      "timestamp_s": 3.971,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2651,
+          "xyxy": [
+            19.0,
+            299.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 121,
+      "timestamp_s": 4.004,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 122,
+      "timestamp_s": 4.037,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2568,
+          "xyxy": [
+            18.0,
+            297.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 123,
+      "timestamp_s": 4.071,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3132,
+          "xyxy": [
+            15.0,
+            294.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 124,
+      "timestamp_s": 4.104,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3091,
+          "xyxy": [
+            15.0,
+            296.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 125,
+      "timestamp_s": 4.137,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3157,
+          "xyxy": [
+            17.0,
+            297.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 126,
+      "timestamp_s": 4.171,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2991,
+          "xyxy": [
+            16.0,
+            297.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 127,
+      "timestamp_s": 4.204,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2966,
+          "xyxy": [
+            15.0,
+            297.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 128,
+      "timestamp_s": 4.238,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2776,
+          "xyxy": [
+            19.0,
+            296.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 129,
+      "timestamp_s": 4.271,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2705,
+          "xyxy": [
+            19.0,
+            296.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 130,
+      "timestamp_s": 4.304,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2712,
+          "xyxy": [
+            20.0,
+            295.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 131,
+      "timestamp_s": 4.338,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2998,
+          "xyxy": [
+            161.0,
+            321.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 132,
+      "timestamp_s": 4.371,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.283,
+          "xyxy": [
+            22.0,
+            297.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 133,
+      "timestamp_s": 4.404,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.269,
+          "xyxy": [
+            196.0,
+            322.5,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 134,
+      "timestamp_s": 4.438,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2744,
+          "xyxy": [
+            313.0,
+            331.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 135,
+      "timestamp_s": 4.471,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2727,
+          "xyxy": [
+            23.0,
+            293.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 136,
+      "timestamp_s": 4.505,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2727,
+          "xyxy": [
+            305.0,
+            330.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 137,
+      "timestamp_s": 4.538,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2737,
+          "xyxy": [
+            296.8,
+            328.0,
+            1271.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 138,
+      "timestamp_s": 4.571,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2869,
+          "xyxy": [
+            23.0,
+            290.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 139,
+      "timestamp_s": 4.605,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2705,
+          "xyxy": [
+            24.0,
+            292.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 140,
+      "timestamp_s": 4.638,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2705,
+          "xyxy": [
+            23.0,
+            291.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 141,
+      "timestamp_s": 4.671,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2822,
+          "xyxy": [
+            24.0,
+            290.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 142,
+      "timestamp_s": 4.705,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2629,
+          "xyxy": [
+            26.0,
+            290.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 143,
+      "timestamp_s": 4.738,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2805,
+          "xyxy": [
+            22.0,
+            292.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 144,
+      "timestamp_s": 4.771,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2546,
+          "xyxy": [
+            22.0,
+            294.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 145,
+      "timestamp_s": 4.805,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2605,
+          "xyxy": [
+            18.0,
+            292.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 146,
+      "timestamp_s": 4.838,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2698,
+          "xyxy": [
+            18.0,
+            289.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 147,
+      "timestamp_s": 4.872,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2854,
+          "xyxy": [
+            18.0,
+            290.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 148,
+      "timestamp_s": 4.905,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2751,
+          "xyxy": [
+            18.0,
+            289.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 149,
+      "timestamp_s": 4.938,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2966,
+          "xyxy": [
+            18.0,
+            287.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 150,
+      "timestamp_s": 4.972,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3049,
+          "xyxy": [
+            18.0,
+            291.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 151,
+      "timestamp_s": 5.005,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2861,
+          "xyxy": [
+            18.0,
+            292.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 152,
+      "timestamp_s": 5.038,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.259,
+          "xyxy": [
+            20.0,
+            295.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 153,
+      "timestamp_s": 5.072,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 154,
+      "timestamp_s": 5.105,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2532,
+          "xyxy": [
+            319.8,
+            327.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 155,
+      "timestamp_s": 5.138,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2681,
+          "xyxy": [
+            21.0,
+            296.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 156,
+      "timestamp_s": 5.172,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2681,
+          "xyxy": [
+            20.0,
+            297.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 157,
+      "timestamp_s": 5.205,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2554,
+          "xyxy": [
+            18.0,
+            299.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 158,
+      "timestamp_s": 5.239,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2622,
+          "xyxy": [
+            18.0,
+            298.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 159,
+      "timestamp_s": 5.272,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2637,
+          "xyxy": [
+            20.0,
+            298.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 160,
+      "timestamp_s": 5.305,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2776,
+          "xyxy": [
+            302.8,
+            327.8,
+            1271.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 161,
+      "timestamp_s": 5.339,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2861,
+          "xyxy": [
+            295.0,
+            326.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 162,
+      "timestamp_s": 5.372,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2886,
+          "xyxy": [
+            299.0,
+            327.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 163,
+      "timestamp_s": 5.405,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2776,
+          "xyxy": [
+            293.0,
+            327.5,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 164,
+      "timestamp_s": 5.439,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2791,
+          "xyxy": [
+            304.2,
+            328.5,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 165,
+      "timestamp_s": 5.472,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2822,
+          "xyxy": [
+            306.2,
+            329.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 166,
+      "timestamp_s": 5.506,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2798,
+          "xyxy": [
+            294.8,
+            329.0,
+            1273.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 167,
+      "timestamp_s": 5.539,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2681,
+          "xyxy": [
+            295.0,
+            329.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 168,
+      "timestamp_s": 5.572,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2805,
+          "xyxy": [
+            26.0,
+            291.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 169,
+      "timestamp_s": 5.606,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3098,
+          "xyxy": [
+            22.0,
+            288.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 170,
+      "timestamp_s": 5.639,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3115,
+          "xyxy": [
+            22.0,
+            288.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 171,
+      "timestamp_s": 5.672,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3208,
+          "xyxy": [
+            18.0,
+            288.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 172,
+      "timestamp_s": 5.706,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2983,
+          "xyxy": [
+            22.0,
+            288.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 173,
+      "timestamp_s": 5.739,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2998,
+          "xyxy": [
+            21.0,
+            289.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 174,
+      "timestamp_s": 5.772,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2886,
+          "xyxy": [
+            22.0,
+            290.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 175,
+      "timestamp_s": 5.806,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.283,
+          "xyxy": [
+            22.0,
+            290.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 176,
+      "timestamp_s": 5.839,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3008,
+          "xyxy": [
+            23.0,
+            293.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 177,
+      "timestamp_s": 5.873,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2949,
+          "xyxy": [
+            24.0,
+            292.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 178,
+      "timestamp_s": 5.906,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2776,
+          "xyxy": [
+            22.0,
+            292.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 179,
+      "timestamp_s": 5.939,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2903,
+          "xyxy": [
+            22.0,
+            292.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 180,
+      "timestamp_s": 5.973,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2974,
+          "xyxy": [
+            20.0,
+            292.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 181,
+      "timestamp_s": 6.006,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2837,
+          "xyxy": [
+            21.0,
+            294.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 182,
+      "timestamp_s": 6.039,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.272,
+          "xyxy": [
+            23.0,
+            294.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 183,
+      "timestamp_s": 6.073,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2744,
+          "xyxy": [
+            24.0,
+            293.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 184,
+      "timestamp_s": 6.106,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2712,
+          "xyxy": [
+            24.0,
+            294.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 185,
+      "timestamp_s": 6.139,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2644,
+          "xyxy": [
+            302.0,
+            327.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 186,
+      "timestamp_s": 6.173,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2644,
+          "xyxy": [
+            308.2,
+            328.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 187,
+      "timestamp_s": 6.206,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2698,
+          "xyxy": [
+            314.0,
+            328.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 188,
+      "timestamp_s": 6.24,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2673,
+          "xyxy": [
+            312.0,
+            326.8,
+            1273.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 189,
+      "timestamp_s": 6.273,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2759,
+          "xyxy": [
+            325.0,
+            326.0,
+            1273.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 190,
+      "timestamp_s": 6.306,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2681,
+          "xyxy": [
+            316.0,
+            325.2,
+            1273.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 191,
+      "timestamp_s": 6.34,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2847,
+          "xyxy": [
+            324.2,
+            327.0,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 192,
+      "timestamp_s": 6.373,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2847,
+          "xyxy": [
+            318.2,
+            326.8,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 193,
+      "timestamp_s": 6.406,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2893,
+          "xyxy": [
+            307.0,
+            324.8,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 194,
+      "timestamp_s": 6.44,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2925,
+          "xyxy": [
+            311.0,
+            325.5,
+            1275.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 195,
+      "timestamp_s": 6.473,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2935,
+          "xyxy": [
+            302.0,
+            325.0,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 196,
+      "timestamp_s": 6.507,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2983,
+          "xyxy": [
+            328.2,
+            325.2,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 197,
+      "timestamp_s": 6.54,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2869,
+          "xyxy": [
+            332.0,
+            325.8,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 198,
+      "timestamp_s": 6.573,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2805,
+          "xyxy": [
+            329.0,
+            327.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 199,
+      "timestamp_s": 6.607,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2776,
+          "xyxy": [
+            331.0,
+            326.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 200,
+      "timestamp_s": 6.64,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2737,
+          "xyxy": [
+            327.0,
+            325.2,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 201,
+      "timestamp_s": 6.673,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2869,
+          "xyxy": [
+            326.2,
+            325.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 202,
+      "timestamp_s": 6.707,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2744,
+          "xyxy": [
+            338.2,
+            324.8,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 203,
+      "timestamp_s": 6.74,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2666,
+          "xyxy": [
+            343.8,
+            325.0,
+            1270.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 204,
+      "timestamp_s": 6.773,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.269,
+          "xyxy": [
+            367.0,
+            326.5,
+            1270.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 205,
+      "timestamp_s": 6.807,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2737,
+          "xyxy": [
+            346.0,
+            327.0,
+            1270.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 206,
+      "timestamp_s": 6.84,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2712,
+          "xyxy": [
+            344.0,
+            327.5,
+            1271.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 207,
+      "timestamp_s": 6.874,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.272,
+          "xyxy": [
+            332.0,
+            329.0,
+            1271.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 208,
+      "timestamp_s": 6.907,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2598,
+          "xyxy": [
+            316.2,
+            330.0,
+            1270.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 209,
+      "timestamp_s": 6.94,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2705,
+          "xyxy": [
+            204.0,
+            322.5,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 210,
+      "timestamp_s": 6.974,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2712,
+          "xyxy": [
+            208.0,
+            323.5,
+            1270.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 211,
+      "timestamp_s": 7.007,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2637,
+          "xyxy": [
+            311.0,
+            327.8,
+            1270.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 212,
+      "timestamp_s": 7.04,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2568,
+          "xyxy": [
+            316.0,
+            328.2,
+            1271.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 213,
+      "timestamp_s": 7.074,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2561,
+          "xyxy": [
+            325.2,
+            329.0,
+            1271.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 214,
+      "timestamp_s": 7.107,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2612,
+          "xyxy": [
+            338.8,
+            328.0,
+            1271.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 215,
+      "timestamp_s": 7.14,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2637,
+          "xyxy": [
+            338.0,
+            330.0,
+            1270.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 216,
+      "timestamp_s": 7.174,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2576,
+          "xyxy": [
+            330.0,
+            330.0,
+            1271.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 217,
+      "timestamp_s": 7.207,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2737,
+          "xyxy": [
+            200.0,
+            319.5,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 218,
+      "timestamp_s": 7.241,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2783,
+          "xyxy": [
+            188.0,
+            319.5,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 219,
+      "timestamp_s": 7.274,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2925,
+          "xyxy": [
+            217.0,
+            322.0,
+            1271.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 220,
+      "timestamp_s": 7.307,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2744,
+          "xyxy": [
+            212.0,
+            320.5,
+            1270.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 221,
+      "timestamp_s": 7.341,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2681,
+          "xyxy": [
+            214.0,
+            319.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 222,
+      "timestamp_s": 7.374,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 223,
+      "timestamp_s": 7.407,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 224,
+      "timestamp_s": 7.441,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 225,
+      "timestamp_s": 7.474,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 226,
+      "timestamp_s": 7.508,
+      "num_detections": 0,
+      "per_class_counts": {},
+      "detections": []
+    },
+    {
+      "frame_index": 227,
+      "timestamp_s": 7.541,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2524,
+          "xyxy": [
+            181.0,
+            320.2,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 228,
+      "timestamp_s": 7.574,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2644,
+          "xyxy": [
+            153.0,
+            318.0,
+            1273.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 229,
+      "timestamp_s": 7.608,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3157,
+          "xyxy": [
+            146.0,
+            319.0,
+            1271.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 230,
+      "timestamp_s": 7.641,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3115,
+          "xyxy": [
+            139.0,
+            321.0,
+            1269.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 231,
+      "timestamp_s": 7.674,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3276,
+          "xyxy": [
+            19.0,
+            303.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 232,
+      "timestamp_s": 7.708,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2942,
+          "xyxy": [
+            142.0,
+            321.5,
+            1270.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 233,
+      "timestamp_s": 7.741,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3057,
+          "xyxy": [
+            143.0,
+            321.0,
+            1270.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 234,
+      "timestamp_s": 7.774,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2861,
+          "xyxy": [
+            160.0,
+            321.0,
+            1270.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 235,
+      "timestamp_s": 7.808,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3115,
+          "xyxy": [
+            150.0,
+            321.8,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 236,
+      "timestamp_s": 7.841,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3091,
+          "xyxy": [
+            145.0,
+            320.0,
+            1273.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 237,
+      "timestamp_s": 7.875,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3167,
+          "xyxy": [
+            152.0,
+            320.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 238,
+      "timestamp_s": 7.908,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3115,
+          "xyxy": [
+            165.0,
+            322.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 239,
+      "timestamp_s": 7.941,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3015,
+          "xyxy": [
+            159.0,
+            323.0,
+            1273.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 240,
+      "timestamp_s": 7.975,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2791,
+          "xyxy": [
+            178.0,
+            324.0,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 241,
+      "timestamp_s": 8.008,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2991,
+          "xyxy": [
+            182.0,
+            325.8,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 242,
+      "timestamp_s": 8.041,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2974,
+          "xyxy": [
+            158.0,
+            323.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 243,
+      "timestamp_s": 8.075,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3157,
+          "xyxy": [
+            156.0,
+            323.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 244,
+      "timestamp_s": 8.108,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3108,
+          "xyxy": [
+            158.0,
+            321.0,
+            1273.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 245,
+      "timestamp_s": 8.141,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2861,
+          "xyxy": [
+            181.0,
+            322.0,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 246,
+      "timestamp_s": 8.175,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.283,
+          "xyxy": [
+            178.0,
+            322.5,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 247,
+      "timestamp_s": 8.208,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2791,
+          "xyxy": [
+            191.0,
+            322.5,
+            1273.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 248,
+      "timestamp_s": 8.242,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2878,
+          "xyxy": [
+            177.0,
+            323.5,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 249,
+      "timestamp_s": 8.275,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2847,
+          "xyxy": [
+            183.0,
+            323.5,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 250,
+      "timestamp_s": 8.308,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2878,
+          "xyxy": [
+            178.0,
+            323.0,
+            1271.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 251,
+      "timestamp_s": 8.342,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2869,
+          "xyxy": [
+            191.0,
+            322.5,
+            1271.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 252,
+      "timestamp_s": 8.375,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.2622,
+          "xyxy": [
+            200.0,
+            320.5,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 253,
+      "timestamp_s": 8.408,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3032,
+          "xyxy": [
+            182.0,
+            322.0,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 254,
+      "timestamp_s": 8.442,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3208,
+          "xyxy": [
+            169.0,
+            322.0,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 255,
+      "timestamp_s": 8.475,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3354,
+          "xyxy": [
+            172.0,
+            324.0,
+            1276.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 256,
+      "timestamp_s": 8.509,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3149,
+          "xyxy": [
+            174.0,
+            324.5,
+            1276.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 257,
+      "timestamp_s": 8.542,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3115,
+          "xyxy": [
+            176.0,
+            324.2,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 258,
+      "timestamp_s": 8.575,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3174,
+          "xyxy": [
+            154.0,
+            323.0,
+            1273.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 259,
+      "timestamp_s": 8.609,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3157,
+          "xyxy": [
+            150.0,
+            322.0,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 260,
+      "timestamp_s": 8.642,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3328,
+          "xyxy": [
+            142.0,
+            320.0,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 261,
+      "timestamp_s": 8.675,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.332,
+          "xyxy": [
+            146.0,
+            319.8,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 262,
+      "timestamp_s": 8.709,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3167,
+          "xyxy": [
+            148.0,
+            319.0,
+            1273.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 263,
+      "timestamp_s": 8.742,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3167,
+          "xyxy": [
+            148.0,
+            318.5,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 264,
+      "timestamp_s": 8.775,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3184,
+          "xyxy": [
+            144.0,
+            320.0,
+            1270.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 265,
+      "timestamp_s": 8.809,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.314,
+          "xyxy": [
+            157.0,
+            319.5,
+            1269.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 266,
+      "timestamp_s": 8.842,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3157,
+          "xyxy": [
+            140.0,
+            318.5,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 267,
+      "timestamp_s": 8.876,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3496,
+          "xyxy": [
+            138.0,
+            318.5,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 268,
+      "timestamp_s": 8.909,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3452,
+          "xyxy": [
+            152.0,
+            318.0,
+            1273.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 269,
+      "timestamp_s": 8.942,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3621,
+          "xyxy": [
+            142.0,
+            319.2,
+            1272.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 270,
+      "timestamp_s": 8.976,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3311,
+          "xyxy": [
+            147.0,
+            320.0,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 271,
+      "timestamp_s": 9.009,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3235,
+          "xyxy": [
+            122.0,
+            306.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 272,
+      "timestamp_s": 9.042,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3337,
+          "xyxy": [
+            146.0,
+            319.2,
+            1276.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 273,
+      "timestamp_s": 9.076,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3259,
+          "xyxy": [
+            145.0,
+            321.0,
+            1277.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 274,
+      "timestamp_s": 9.109,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3252,
+          "xyxy": [
+            157.0,
+            322.2,
+            1277.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 275,
+      "timestamp_s": 9.142,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3311,
+          "xyxy": [
+            155.0,
+            322.0,
+            1276.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 276,
+      "timestamp_s": 9.176,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3201,
+          "xyxy": [
+            144.0,
+            320.8,
+            1276.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 277,
+      "timestamp_s": 9.209,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3328,
+          "xyxy": [
+            77.0,
+            302.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 278,
+      "timestamp_s": 9.243,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.354,
+          "xyxy": [
+            79.0,
+            302.8,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 279,
+      "timestamp_s": 9.276,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3584,
+          "xyxy": [
+            71.0,
+            303.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 280,
+      "timestamp_s": 9.309,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3477,
+          "xyxy": [
+            79.0,
+            303.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 281,
+      "timestamp_s": 9.343,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3286,
+          "xyxy": [
+            78.0,
+            303.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 282,
+      "timestamp_s": 9.376,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3057,
+          "xyxy": [
+            162.0,
+            320.0,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 283,
+      "timestamp_s": 9.409,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3208,
+          "xyxy": [
+            94.0,
+            303.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 284,
+      "timestamp_s": 9.443,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3115,
+          "xyxy": [
+            159.0,
+            321.0,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 285,
+      "timestamp_s": 9.476,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3311,
+          "xyxy": [
+            158.0,
+            321.0,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 286,
+      "timestamp_s": 9.51,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3259,
+          "xyxy": [
+            157.0,
+            320.0,
+            1276.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 287,
+      "timestamp_s": 9.543,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3345,
+          "xyxy": [
+            148.0,
+            319.0,
+            1274.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 288,
+      "timestamp_s": 9.576,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.355,
+          "xyxy": [
+            140.0,
+            318.0,
+            1275.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 289,
+      "timestamp_s": 9.61,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3674,
+          "xyxy": [
+            55.0,
+            303.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 290,
+      "timestamp_s": 9.643,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3804,
+          "xyxy": [
+            62.0,
+            303.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 291,
+      "timestamp_s": 9.676,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3904,
+          "xyxy": [
+            60.0,
+            304.2,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 292,
+      "timestamp_s": 9.71,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3748,
+          "xyxy": [
+            60.0,
+            304.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 293,
+      "timestamp_s": 9.743,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3638,
+          "xyxy": [
+            54.0,
+            304.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 294,
+      "timestamp_s": 9.776,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3496,
+          "xyxy": [
+            58.0,
+            305.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 295,
+      "timestamp_s": 9.81,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3567,
+          "xyxy": [
+            70.0,
+            304.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 296,
+      "timestamp_s": 9.843,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3442,
+          "xyxy": [
+            61.0,
+            304.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 297,
+      "timestamp_s": 9.877,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3738,
+          "xyxy": [
+            70.0,
+            304.0,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 298,
+      "timestamp_s": 9.91,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3767,
+          "xyxy": [
+            64.0,
+            304.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 299,
+      "timestamp_s": 9.943,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3904,
+          "xyxy": [
+            62.0,
+            304.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    },
+    {
+      "frame_index": 300,
+      "timestamp_s": 9.977,
+      "num_detections": 1,
+      "per_class_counts": {
+        "pit": 1
+      },
+      "detections": [
+        {
+          "class_id": 3,
+          "class_name": "pit",
+          "confidence": 0.3757,
+          "xyxy": [
+            65.0,
+            305.5,
+            1280.0,
+            720.0
+          ]
+        }
+      ]
+    }
+  ]
+}

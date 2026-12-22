@@ -1,0 +1,26 @@
+{
+  "summary": {
+    "video_id": "v10_clean_fp_vert",
+    "dir": "V",
+    "window": "400x400",
+    "speed": 12,
+    "alpha_beta": "1.08/+8",
+    "blur_k": 3,
+    "clean_fp_check": true,
+    "frames": 160,
+    "gt_boxes": 0,
+    "pred_boxes_025": 66,
+    "TP_025": 0,
+    "FP_025": 66,
+    "FN_025": 0,
+    "P_025": "N/A (clean)",
+    "R_025": "N/A (clean)",
+    "mAP50": "N/A (clean)",
+    "mAP50_95": "N/A (clean)",
+    "infer_fps": 41.93,
+    "e2e_fps": 36.17,
+    "unique_pred_tracks": 4
+  },
+  "ap_per_class": {},
+  "output_mp4": "v2_strip/video_outputs/v10_clean_fp_vert_annotated.mp4"
+}

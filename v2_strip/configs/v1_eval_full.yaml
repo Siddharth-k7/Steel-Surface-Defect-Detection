@@ -1,0 +1,11 @@
+path: v2_strip/datasets/v1_eval_remapped
+train: images/test_cr7_full
+val: images/test_cr7_full
+nc: 6
+names:
+- crazing
+- inclusion
+- patches
+- pitted_surface
+- rolled-in_scale
+- scratches

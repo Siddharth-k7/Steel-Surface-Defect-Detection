@@ -1,0 +1,98 @@
+{
+  "test_cr7_subset": {
+    "v1_covered_4cls_P": 0.0426,
+    "v1_covered_4cls_R": 0.1672,
+    "v1_covered_4cls_mAP50": 0.0164,
+    "v1_covered_4cls_mAP50_95": 0.0063,
+    "per_class": {
+      "inclusion->inclusion": {
+        "v1_id": 1,
+        "P": 0.0129,
+        "R": 0.2426,
+        "mAP50": 0.0104,
+        "mAP50_95": 0.0026
+      },
+      "patches->patch_spot": {
+        "v1_id": 2,
+        "P": 0.1277,
+        "R": 0.2649,
+        "mAP50": 0.0483,
+        "mAP50_95": 0.0205
+      },
+      "pitted_surface->pit": {
+        "v1_id": 3,
+        "P": 0.0015,
+        "R": 0.0055,
+        "mAP50": 0.0005,
+        "mAP50_95": 0.0001
+      },
+      "scratches->scratch_linear": {
+        "v1_id": 5,
+        "P": 0.0283,
+        "R": 0.1556,
+        "mAP50": 0.0065,
+        "mAP50_95": 0.0019
+      }
+    },
+    "class_6_other_preds": {
+      "conf>=0.001": 4799,
+      "conf>=0.100": 473,
+      "conf>=0.250": 328,
+      "conf>=0.500": 195
+    },
+    "class_6_other_images": {
+      "conf>=0.001": 447,
+      "conf>=0.100": 167,
+      "conf>=0.250": 133,
+      "conf>=0.500": 94
+    }
+  },
+  "test_cr7_full": {
+    "v1_covered_4cls_P": 0.0451,
+    "v1_covered_4cls_R": 0.1813,
+    "v1_covered_4cls_mAP50": 0.017,
+    "v1_covered_4cls_mAP50_95": 0.0068,
+    "per_class": {
+      "inclusion->inclusion": {
+        "v1_id": 1,
+        "P": 0.0141,
+        "R": 0.2625,
+        "mAP50": 0.0146,
+        "mAP50_95": 0.0044
+      },
+      "patches->patch_spot": {
+        "v1_id": 2,
+        "P": 0.1231,
+        "R": 0.2488,
+        "mAP50": 0.0419,
+        "mAP50_95": 0.0196
+      },
+      "pitted_surface->pit": {
+        "v1_id": 3,
+        "P": 0.0018,
+        "R": 0.0055,
+        "mAP50": 0.0001,
+        "mAP50_95": 0.0
+      },
+      "scratches->scratch_linear": {
+        "v1_id": 5,
+        "P": 0.0416,
+        "R": 0.2083,
+        "mAP50": 0.0114,
+        "mAP50_95": 0.003
+      }
+    },
+    "class_6_other_preds": {
+      "conf>=0.001": 25304,
+      "conf>=0.100": 2404,
+      "conf>=0.250": 1627,
+      "conf>=0.500": 929
+    },
+    "class_6_other_images": {
+      "conf>=0.001": 2299,
+      "conf>=0.100": 854,
+      "conf>=0.250": 669,
+      "conf>=0.500": 473
+    }
+  }
+}

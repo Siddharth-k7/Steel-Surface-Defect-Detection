@@ -1,0 +1,215 @@
+{
+  "weights": "v2_strip/runs/exp_b_yolo26s_640/weights/best.pt",
+  "split": "test_cr7 (812 images)",
+  "conf": 0.25,
+  "match_iou": 0.5,
+  "nms_iou": 0.6,
+  "class_6_other_preds_at_025": 0,
+  "labels_order": [
+    "scratch_linear",
+    "inclusion",
+    "patch_spot",
+    "pit",
+    "dent_deformation",
+    "hole_punch",
+    "background"
+  ],
+  "convention": "rows=predicted_class, cols=true_gt_class; greedy 1-to-1 class-agnostic IoU>=0.50 matching",
+  "total_gt_boxes": 2175,
+  "total_pred_boxes": 2240,
+  "total_correct_tp": 1864,
+  "raw_counts": [
+    [
+      224,
+      1,
+      0,
+      0,
+      0,
+      0,
+      85
+    ],
+    [
+      0,
+      300,
+      4,
+      0,
+      0,
+      0,
+      61
+    ],
+    [
+      0,
+      3,
+      571,
+      1,
+      0,
+      0,
+      111
+    ],
+    [
+      0,
+      0,
+      2,
+      276,
+      0,
+      0,
+      79
+    ],
+    [
+      0,
+      0,
+      0,
+      6,
+      238,
+      0,
+      18
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      0,
+      255,
+      4
+    ],
+    [
+      78,
+      66,
+      61,
+      78,
+      7,
+      3,
+      0
+    ]
+  ],
+  "col_normalized": [
+    [
+      0.7417,
+      0.0027,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2374
+    ],
+    [
+      0.0,
+      0.8086,
+      0.0063,
+      0.0,
+      0.0,
+      0.0,
+      0.1704
+    ],
+    [
+      0.0,
+      0.0081,
+      0.895,
+      0.0028,
+      0.0,
+      0.0,
+      0.3101
+    ],
+    [
+      0.0,
+      0.0,
+      0.0031,
+      0.7645,
+      0.0,
+      0.0,
+      0.2207
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0166,
+      0.9714,
+      0.0,
+      0.0503
+    ],
+    [
+      0.0,
+      0.0027,
+      0.0,
+      0.0,
+      0.0,
+      0.9884,
+      0.0112
+    ],
+    [
+      0.2583,
+      0.1779,
+      0.0956,
+      0.2161,
+      0.0286,
+      0.0116,
+      0.0
+    ]
+  ],
+  "top_5_class_to_class_confusions": [
+    {
+      "true_class": "pit",
+      "predicted_as": "dent_deformation",
+      "count": 6,
+      "pct_of_true_col": 1.66
+    },
+    {
+      "true_class": "patch_spot",
+      "predicted_as": "inclusion",
+      "count": 4,
+      "pct_of_true_col": 0.63
+    },
+    {
+      "true_class": "inclusion",
+      "predicted_as": "patch_spot",
+      "count": 3,
+      "pct_of_true_col": 0.81
+    },
+    {
+      "true_class": "patch_spot",
+      "predicted_as": "pit",
+      "count": 2,
+      "pct_of_true_col": 0.31
+    },
+    {
+      "true_class": "inclusion",
+      "predicted_as": "scratch_linear",
+      "count": 1,
+      "pct_of_true_col": 0.27
+    }
+  ],
+  "top_5_overall_off_diagonal": [
+    {
+      "true_class": "background",
+      "predicted_as": "patch_spot",
+      "count": 111,
+      "pct_of_true_col": 31.01
+    },
+    {
+      "true_class": "background",
+      "predicted_as": "scratch_linear",
+      "count": 85,
+      "pct_of_true_col": 23.74
+    },
+    {
+      "true_class": "background",
+      "predicted_as": "pit",
+      "count": 79,
+      "pct_of_true_col": 22.07
+    },
+    {
+      "true_class": "scratch_linear",
+      "predicted_as": "background",
+      "count": 78,
+      "pct_of_true_col": 25.83
+    },
+    {
+      "true_class": "pit",
+      "predicted_as": "background",
+      "count": 78,
+      "pct_of_true_col": 21.61
+    }
+  ]
+}

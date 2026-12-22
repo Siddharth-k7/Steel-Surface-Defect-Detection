@@ -1,0 +1,164 @@
+{
+  "scratch_linear": [
+    {
+      "image": "cr7_linear299.jpg",
+      "label": "scratch OK: linear299.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_linear228.jpg",
+      "label": "scratch OK: linear228.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_linear535.jpg",
+      "label": "scratch OK: linear535.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_linear101.jpg",
+      "label": "scratch ERR: missed GT",
+      "is_error": true
+    },
+    {
+      "image": "cr7_linear104.jpg",
+      "label": "scratch ERR: missed GT",
+      "is_error": true
+    }
+  ],
+  "inclusion": [
+    {
+      "image": "cr7_inclusions233.jpg",
+      "label": "incl OK: inclusions233.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_inclusions504.jpg",
+      "label": "incl OK: inclusions504.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_inclusions103.jpg",
+      "label": "incl OK: inclusions103.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_inclusions227.jpg",
+      "label": "incl ERR: incl->hole",
+      "is_error": true
+    },
+    {
+      "image": "cr7_inclusions338.jpg",
+      "label": "incl ERR: incl->patch",
+      "is_error": true
+    }
+  ],
+  "patch_spot": [
+    {
+      "image": "cr7_oil_spots387.jpg",
+      "label": "patch OK: oil_spots387.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_oil_spots467.jpg",
+      "label": "patch OK: oil_spots467.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_oil_spots585.jpg",
+      "label": "patch OK: oil_spots585.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_oil_spots333.jpg",
+      "label": "patch ERR: patch->incl",
+      "is_error": true
+    },
+    {
+      "image": "cr7_oil_spots345.jpg",
+      "label": "patch ERR: patch->pit",
+      "is_error": true
+    }
+  ],
+  "pit": [
+    {
+      "image": "cr7_pits96.jpg",
+      "label": "pit OK: pits96.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_pits137.jpg",
+      "label": "pit OK: pits137.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_pits113.jpg",
+      "label": "pit OK: pits113.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_pits263.jpg",
+      "label": "pit ERR: pit->dent",
+      "is_error": true
+    },
+    {
+      "image": "cr7_pits277.jpg",
+      "label": "pit ERR: pit->dent",
+      "is_error": true
+    }
+  ],
+  "dent_deformation": [
+    {
+      "image": "cr7_dents196.jpg",
+      "label": "dent OK: dents196.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_dents423.jpg",
+      "label": "dent OK: dents423.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_dents131.jpg",
+      "label": "dent OK: dents131.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_dents500.jpg",
+      "label": "dent ERR: missed GT",
+      "is_error": true
+    },
+    {
+      "image": "cr7_dents518.jpg",
+      "label": "dent ERR: missed GT",
+      "is_error": true
+    }
+  ],
+  "hole_punch": [
+    {
+      "image": "cr7_punching19.jpg",
+      "label": "hole OK: punching19.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_punching12.jpg",
+      "label": "hole OK: punching12.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_punching304.jpg",
+      "label": "hole OK: punching304.jpg",
+      "is_error": false
+    },
+    {
+      "image": "cr7_punching27.jpg",
+      "label": "hole ERR: missed GT",
+      "is_error": true
+    },
+    {
+      "image": "cr7_punching564.jpg",
+      "label": "hole ERR: missed GT",
+      "is_error": true
+    }
+  ]
+}

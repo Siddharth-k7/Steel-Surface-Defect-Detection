@@ -1,0 +1,9 @@
+pred\true,scratch_linear,inclusion,patch_spot,pit,dent_deformation,hole_punch,background,row_sum
+scratch_linear,224,1,0,0,0,0,85,310
+inclusion,0,300,4,0,0,0,61,365
+patch_spot,0,3,571,1,0,0,111,686
+pit,0,0,2,276,0,0,79,357
+dent_deformation,0,0,0,6,238,0,18,262
+hole_punch,0,1,0,0,0,255,4,260
+background,78,66,61,78,7,3,0,293
+col_sum,302,371,638,361,245,258,358,2533

@@ -1,0 +1,210 @@
+{
+  "val_combined": {
+    "data_yaml": "v2_strip/datasets/exp_b_with_cr7_train/data.yaml",
+    "split": "val",
+    "imgsz": 640,
+    "all_present_P": 0.8065,
+    "all_present_R": 0.7722,
+    "all_present_mAP50": 0.8249,
+    "all_present_mAP50_95": 0.4839,
+    "macro_0_to_5": {
+      "P": 0.8189,
+      "R": 0.81,
+      "mAP50": 0.8487,
+      "mAP50_95": 0.5126
+    },
+    "per_class": {
+      "scratch_linear": {
+        "class_id": 0,
+        "P": 0.7651,
+        "R": 0.783,
+        "mAP50": 0.8193,
+        "mAP50_95": 0.4104
+      },
+      "inclusion": {
+        "class_id": 1,
+        "P": 0.7322,
+        "R": 0.6905,
+        "mAP50": 0.7699,
+        "mAP50_95": 0.3963
+      },
+      "patch_spot": {
+        "class_id": 2,
+        "P": 0.7757,
+        "R": 0.796,
+        "mAP50": 0.8442,
+        "mAP50_95": 0.5045
+      },
+      "pit": {
+        "class_id": 3,
+        "P": 0.8496,
+        "R": 0.7698,
+        "mAP50": 0.8088,
+        "mAP50_95": 0.38
+      },
+      "dent_deformation": {
+        "class_id": 4,
+        "P": 0.8779,
+        "R": 0.8563,
+        "mAP50": 0.8879,
+        "mAP50_95": 0.6782
+      },
+      "hole_punch": {
+        "class_id": 5,
+        "P": 0.9128,
+        "R": 0.9644,
+        "mAP50": 0.962,
+        "mAP50_95": 0.7061
+      },
+      "other": {
+        "class_id": 6,
+        "P": 0.7324,
+        "R": 0.5454,
+        "mAP50": 0.6818,
+        "mAP50_95": 0.3116
+      }
+    }
+  },
+  "val_cr7_only": {
+    "data_yaml": "v2_strip/datasets/exp_b_with_cr7_train/data_val_cr7.yaml",
+    "split": "val",
+    "imgsz": 640,
+    "all_present_P": 0.8384,
+    "all_present_R": 0.8208,
+    "all_present_mAP50": 0.8587,
+    "all_present_mAP50_95": 0.5471,
+    "macro_0_to_5": {
+      "P": 0.8384,
+      "R": 0.8208,
+      "mAP50": 0.8588,
+      "mAP50_95": 0.5471
+    },
+    "per_class": {
+      "scratch_linear": {
+        "class_id": 0,
+        "P": 0.741,
+        "R": 0.6382,
+        "mAP50": 0.7169,
+        "mAP50_95": 0.297
+      },
+      "inclusion": {
+        "class_id": 1,
+        "P": 0.7667,
+        "R": 0.7462,
+        "mAP50": 0.8125,
+        "mAP50_95": 0.4186
+      },
+      "patch_spot": {
+        "class_id": 2,
+        "P": 0.801,
+        "R": 0.896,
+        "mAP50": 0.9096,
+        "mAP50_95": 0.6203
+      },
+      "pit": {
+        "class_id": 3,
+        "P": 0.8433,
+        "R": 0.7197,
+        "mAP50": 0.7793,
+        "mAP50_95": 0.3322
+      },
+      "dent_deformation": {
+        "class_id": 4,
+        "P": 0.9249,
+        "R": 0.9669,
+        "mAP50": 0.9663,
+        "mAP50_95": 0.8215
+      },
+      "hole_punch": {
+        "class_id": 5,
+        "P": 0.9533,
+        "R": 0.9578,
+        "mAP50": 0.9679,
+        "mAP50_95": 0.793
+      }
+    },
+    "class_6_other_preds": {
+      "conf>=0.001": 8,
+      "conf>=0.100": 0,
+      "conf>=0.250": 0,
+      "conf>=0.500": 0
+    },
+    "class_6_other_images": {
+      "conf>=0.001": 7,
+      "conf>=0.100": 0,
+      "conf>=0.250": 0,
+      "conf>=0.500": 0
+    }
+  },
+  "test_cr7": {
+    "data_yaml": "v2_strip/datasets/exp_b_with_cr7_train/data.yaml",
+    "split": "test",
+    "imgsz": 640,
+    "all_present_P": 0.8655,
+    "all_present_R": 0.8453,
+    "all_present_mAP50": 0.8885,
+    "all_present_mAP50_95": 0.5674,
+    "macro_0_to_5": {
+      "P": 0.8655,
+      "R": 0.8453,
+      "mAP50": 0.8885,
+      "mAP50_95": 0.5674
+    },
+    "per_class": {
+      "scratch_linear": {
+        "class_id": 0,
+        "P": 0.8026,
+        "R": 0.7135,
+        "mAP50": 0.7941,
+        "mAP50_95": 0.3365
+      },
+      "inclusion": {
+        "class_id": 1,
+        "P": 0.8509,
+        "R": 0.7682,
+        "mAP50": 0.8433,
+        "mAP50_95": 0.4387
+      },
+      "patch_spot": {
+        "class_id": 2,
+        "P": 0.8294,
+        "R": 0.884,
+        "mAP50": 0.9264,
+        "mAP50_95": 0.6284
+      },
+      "pit": {
+        "class_id": 3,
+        "P": 0.7926,
+        "R": 0.7507,
+        "mAP50": 0.7963,
+        "mAP50_95": 0.3352
+      },
+      "dent_deformation": {
+        "class_id": 4,
+        "P": 0.9287,
+        "R": 0.9633,
+        "mAP50": 0.9848,
+        "mAP50_95": 0.8376
+      },
+      "hole_punch": {
+        "class_id": 5,
+        "P": 0.9889,
+        "R": 0.9922,
+        "mAP50": 0.986,
+        "mAP50_95": 0.8281
+      }
+    },
+    "class_6_other_preds": {
+      "conf>=0.001": 42,
+      "conf>=0.100": 0,
+      "conf>=0.250": 0,
+      "conf>=0.500": 0
+    },
+    "class_6_other_images": {
+      "conf>=0.001": 28,
+      "conf>=0.100": 0,
+      "conf>=0.250": 0,
+      "conf>=0.500": 0
+    }
+  }
+}

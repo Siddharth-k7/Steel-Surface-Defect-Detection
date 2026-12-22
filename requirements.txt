@@ -1,0 +1,12 @@
+# Pinned runtime versions from local ml_new environment (Python 3.11/Windows, RTX 3050 6GB).
+# Install PyTorch CUDA 12.8 build first if using an NVIDIA GPU:
+#   pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu128
+torch==2.7.1+cu128
+torchvision==0.22.1+cu128
+ultralytics==8.4.230
+opencv-python==5.0.0.93
+numpy==2.4.6
+Pillow==12.3.0
+PyYAML==6.0.3
+matplotlib==3.11.0
+scipy==1.17.1
